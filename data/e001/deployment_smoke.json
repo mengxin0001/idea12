@@ -1,0 +1,40 @@
+{
+  "versions": {
+    "numpy": "2.5.2"
+  },
+  "optional": {
+    "grid_utilities": false,
+    "cvxopt": false,
+    "cvxpy": false
+  },
+  "criteria": {
+    "sum_rate": {
+      "original_constructor": "Placer.__init__() got an unexpected keyword argument 'num_uavs'",
+      "original_place_xyz": [
+        20.0,
+        0.0,
+        20.0
+      ],
+      "numpy_xyz": [
+        20.0,
+        0.0,
+        20.0
+      ],
+      "match": true
+    },
+    "max_min_rate": {
+      "original_constructor": "Placer.__init__() got an unexpected keyword argument 'num_uavs'",
+      "original_place_xyz": [
+        20.0,
+        20.0,
+        20.0
+      ],
+      "numpy_xyz": [
+        20.0,
+        20.0,
+        20.0
+      ],
+      "match": true
+    }
+  }
+}
