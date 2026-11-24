@@ -1,0 +1,485 @@
+{
+  "status": "static_precheck_passed_cpu_rt",
+  "scene": "B0 Boston official GIS/OSM, local metres",
+  "source": {
+    "coarse": {
+      "relative_path": "/mnt/d/CodexWork/PredLink-UAV/experiments/E180_波士顿真实地图公平复验_20261110/资产/波士顿OSM粗先验/buildings.obj",
+      "sha256": "d66eaf8ba3c0dc2190e380307ee199f0fed98a8bacf02736de923b072fc349d6"
+    },
+    "fine": {
+      "relative_path": "/mnt/d/CodexWork/PredLink-UAV/experiments/E180_波士顿真实地图公平复验_20261110/资产/波士顿官方GIS精细真值/buildings.obj",
+      "sha256": "53009dd2b1021ce464813a9c98f9364bf7d4e7e4322621a3f2f01bc5fb184cf4"
+    }
+  },
+  "geometry": {
+    "region_m": [
+      -200,
+      200,
+      -200,
+      200
+    ],
+    "prior_occupied_fraction": 0.47235,
+    "fine_occupied_fraction": 0.431825,
+    "mean_absolute_height_difference_m": 19.046664006900787,
+    "outside_geometry_retained": true,
+    "source_copy": "geometry/coarse and geometry/fine contain full original meshes; candidate ROI only is cropped"
+  },
+  "carrier_hz": 3500000000.0,
+  "total_bandwidth_hz": 20000000.0,
+  "total_tx_power_dbm": 23.0,
+  "noise_figure_db": 7.0,
+  "noise_dbm_per_user": -105.750612633917,
+  "resource_assumption": "equal orthogonal 1/15 power and bandwidth; single ABS; unlimited backhaul",
+  "flight_height_m": 45.0,
+  "grid_step_m": 20.0,
+  "height_map_step_m": 2.0,
+  "height_map_axis_order": "x,y; centers xmin+dx/2 etc",
+  "flyable_mask_axis_order": "x,y",
+  "max_speed_mps": 10.0,
+  "n_grid": 259,
+  "n_users": 15,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "rt": {
+    "variant": "llvm_ad_mono_polarized",
+    "samples_per_src": 65536,
+    "max_depth": 4,
+    "los": true,
+    "specular": true,
+    "diffraction": true,
+    "edge_diffraction": true,
+    "refraction": false,
+    "diffuse": false,
+    "antenna": "iso V, reciprocal scalar",
+    "power": "incoherent path power sum",
+    "zero_path_floor_db": -180.0
+  },
+  "precheck": [
+    {
+      "coarse_idx": 70,
+      "fine_idx": 162,
+      "coarse_coverage": 0.13333333333333333,
+      "fine_coverage": 0.6,
+      "gap_pp": 46.666666666666664,
+      "coarse_mean_mbps": 2.008086951049097,
+      "fine_mean_mbps": 7.905796683138551,
+      "duration_s": 10.0,
+      "threshold_mbps": 5.0,
+      "coarse_xyz": [
+        -90.0,
+        -10.0,
+        45.0
+      ],
+      "fine_xyz": [
+        50.0,
+        -70.0,
+        45.0
+      ],
+      "same_flight_component": true,
+      "coarse_no_path_fraction": 0.13796653796653796,
+      "fine_no_path_fraction": 0.2157014157014157,
+      "coarse_los_fraction": 0.27438867438867437
+    },
+    {
+      "coarse_idx": 120,
+      "fine_idx": 134,
+      "coarse_coverage": 0.4666666666666667,
+      "fine_coverage": 0.6,
+      "gap_pp": 13.33333333333333,
+      "coarse_mean_mbps": 5.237683058791586,
+      "fine_mean_mbps": 8.513304883599789,
+      "duration_s": 10.0,
+      "threshold_mbps": 5.0,
+      "coarse_xyz": [
+        -10.0,
+        -90.0,
+        45.0
+      ],
+      "fine_xyz": [
+        10.0,
+        -110.0,
+        45.0
+      ],
+      "same_flight_component": false,
+      "coarse_no_path_fraction": 0.16885456885456884,
+      "fine_no_path_fraction": 0.24555984555984556,
+      "coarse_los_fraction": 0.251994851994852
+    },
+    {
+      "coarse_idx": 41,
+      "fine_idx": 101,
+      "coarse_coverage": 0.5333333333333333,
+      "fine_coverage": 0.8666666666666667,
+      "gap_pp": 33.333333333333336,
+      "coarse_mean_mbps": 8.10179109576429,
+      "fine_mean_mbps": 11.095838233527218,
+      "duration_s": 10.0,
+      "threshold_mbps": 5.0,
+      "coarse_xyz": [
+        -130.0,
+        50.0,
+        45.0
+      ],
+      "fine_xyz": [
+        -50.0,
+        130.0,
+        45.0
+      ],
+      "same_flight_component": true,
+      "coarse_no_path_fraction": 0.1341055341055341,
+      "fine_no_path_fraction": 0.2362934362934363,
+      "coarse_los_fraction": 0.2931788931788932
+    }
+  ],
+  "threshold_sensitivity": {
+    "1.0": [
+      {
+        "coarse_idx": 96,
+        "fine_idx": 101,
+        "coarse_coverage": 0.3333333333333333,
+        "fine_coverage": 0.6666666666666666,
+        "gap_pp": 33.33333333333333,
+        "coarse_mean_mbps": 3.5930616316720685,
+        "fine_mean_mbps": 7.549956673007129,
+        "duration_s": 10.0,
+        "threshold_mbps": 1.0
+      },
+      {
+        "coarse_idx": 84,
+        "fine_idx": 146,
+        "coarse_coverage": 0.3333333333333333,
+        "fine_coverage": 0.6666666666666666,
+        "gap_pp": 33.33333333333333,
+        "coarse_mean_mbps": 2.6634465633029154,
+        "fine_mean_mbps": 8.088938602325161,
+        "duration_s": 10.0,
+        "threshold_mbps": 1.0
+      },
+      {
+        "coarse_idx": 23,
+        "fine_idx": 101,
+        "coarse_coverage": 0.5333333333333333,
+        "fine_coverage": 0.8666666666666667,
+        "gap_pp": 33.333333333333336,
+        "coarse_mean_mbps": 6.877256495621641,
+        "fine_mean_mbps": 11.095838233527218,
+        "duration_s": 10.0,
+        "threshold_mbps": 1.0
+      }
+    ],
+    "2.0": [
+      {
+        "coarse_idx": 96,
+        "fine_idx": 101,
+        "coarse_coverage": 0.26666666666666666,
+        "fine_coverage": 0.6666666666666666,
+        "gap_pp": 40.0,
+        "coarse_mean_mbps": 3.5930616316720685,
+        "fine_mean_mbps": 7.549956673007129,
+        "duration_s": 10.0,
+        "threshold_mbps": 2.0
+      },
+      {
+        "coarse_idx": 120,
+        "fine_idx": 154,
+        "coarse_coverage": 0.4666666666666667,
+        "fine_coverage": 0.6666666666666666,
+        "gap_pp": 19.999999999999996,
+        "coarse_mean_mbps": 5.237683058791586,
+        "fine_mean_mbps": 7.093218440075237,
+        "duration_s": 10.0,
+        "threshold_mbps": 2.0
+      },
+      {
+        "coarse_idx": 23,
+        "fine_idx": 101,
+        "coarse_coverage": 0.4666666666666667,
+        "fine_coverage": 0.8666666666666667,
+        "gap_pp": 40.0,
+        "coarse_mean_mbps": 6.877256495621641,
+        "fine_mean_mbps": 11.095838233527218,
+        "duration_s": 10.0,
+        "threshold_mbps": 2.0
+      }
+    ],
+    "3.0": [
+      {
+        "coarse_idx": 96,
+        "fine_idx": 101,
+        "coarse_coverage": 0.26666666666666666,
+        "fine_coverage": 0.6666666666666666,
+        "gap_pp": 40.0,
+        "coarse_mean_mbps": 3.5930616316720685,
+        "fine_mean_mbps": 7.549956673007129,
+        "duration_s": 10.0,
+        "threshold_mbps": 3.0
+      },
+      {
+        "coarse_idx": 106,
+        "fine_idx": 134,
+        "coarse_coverage": 0.26666666666666666,
+        "fine_coverage": 0.6,
+        "gap_pp": 33.33333333333333,
+        "coarse_mean_mbps": 3.6335106811705002,
+        "fine_mean_mbps": 8.513304883599789,
+        "duration_s": 10.0,
+        "threshold_mbps": 3.0
+      },
+      {
+        "coarse_idx": 23,
+        "fine_idx": 101,
+        "coarse_coverage": 0.4666666666666667,
+        "fine_coverage": 0.8666666666666667,
+        "gap_pp": 40.0,
+        "coarse_mean_mbps": 6.877256495621641,
+        "fine_mean_mbps": 11.095838233527218,
+        "duration_s": 10.0,
+        "threshold_mbps": 3.0
+      }
+    ],
+    "5.0": [
+      {
+        "coarse_idx": 70,
+        "fine_idx": 162,
+        "coarse_coverage": 0.13333333333333333,
+        "fine_coverage": 0.6,
+        "gap_pp": 46.666666666666664,
+        "coarse_mean_mbps": 2.008086951049097,
+        "fine_mean_mbps": 7.905796683138551,
+        "duration_s": 10.0,
+        "threshold_mbps": 5.0
+      },
+      {
+        "coarse_idx": 120,
+        "fine_idx": 134,
+        "coarse_coverage": 0.4666666666666667,
+        "fine_coverage": 0.6,
+        "gap_pp": 13.33333333333333,
+        "coarse_mean_mbps": 5.237683058791586,
+        "fine_mean_mbps": 8.513304883599789,
+        "duration_s": 10.0,
+        "threshold_mbps": 5.0
+      },
+      {
+        "coarse_idx": 41,
+        "fine_idx": 101,
+        "coarse_coverage": 0.5333333333333333,
+        "fine_coverage": 0.8666666666666667,
+        "gap_pp": 33.333333333333336,
+        "coarse_mean_mbps": 8.10179109576429,
+        "fine_mean_mbps": 11.095838233527218,
+        "duration_s": 10.0,
+        "threshold_mbps": 5.0
+      }
+    ],
+    "8.0": [
+      {
+        "coarse_idx": 162,
+        "fine_idx": 162,
+        "coarse_coverage": 0.6,
+        "fine_coverage": 0.6,
+        "gap_pp": 0.0,
+        "coarse_mean_mbps": 7.905796683138551,
+        "fine_mean_mbps": 7.905796683138551,
+        "duration_s": 10.0,
+        "threshold_mbps": 8.0
+      },
+      {
+        "coarse_idx": 120,
+        "fine_idx": 134,
+        "coarse_coverage": 0.4,
+        "fine_coverage": 0.6,
+        "gap_pp": 19.999999999999996,
+        "coarse_mean_mbps": 5.237683058791586,
+        "fine_mean_mbps": 8.513304883599789,
+        "duration_s": 10.0,
+        "threshold_mbps": 8.0
+      },
+      {
+        "coarse_idx": 41,
+        "fine_idx": 101,
+        "coarse_coverage": 0.5333333333333333,
+        "fine_coverage": 0.7333333333333333,
+        "gap_pp": 19.999999999999996,
+        "coarse_mean_mbps": 8.10179109576429,
+        "fine_mean_mbps": 11.095838233527218,
+        "duration_s": 10.0,
+        "threshold_mbps": 8.0
+      }
+    ],
+    "10.0": [
+      {
+        "coarse_idx": 31,
+        "fine_idx": 162,
+        "coarse_coverage": 0.3333333333333333,
+        "fine_coverage": 0.4666666666666667,
+        "gap_pp": 13.333333333333336,
+        "coarse_mean_mbps": 5.842858696548419,
+        "fine_mean_mbps": 7.905796683138551,
+        "duration_s": 10.0,
+        "threshold_mbps": 10.0
+      },
+      {
+        "coarse_idx": 134,
+        "fine_idx": 134,
+        "coarse_coverage": 0.6,
+        "fine_coverage": 0.6,
+        "gap_pp": 0.0,
+        "coarse_mean_mbps": 8.513304883599789,
+        "fine_mean_mbps": 8.513304883599789,
+        "duration_s": 10.0,
+        "threshold_mbps": 10.0
+      },
+      {
+        "coarse_idx": 41,
+        "fine_idx": 56,
+        "coarse_coverage": 0.5333333333333333,
+        "fine_coverage": 0.6666666666666666,
+        "gap_pp": 13.33333333333333,
+        "coarse_mean_mbps": 8.10179109576429,
+        "fine_mean_mbps": 10.183948929152601,
+        "duration_s": 10.0,
+        "threshold_mbps": 10.0
+      }
+    ],
+    "15.0": [
+      {
+        "coarse_idx": 162,
+        "fine_idx": 101,
+        "coarse_coverage": 0.26666666666666666,
+        "fine_coverage": 0.3333333333333333,
+        "gap_pp": 6.666666666666665,
+        "coarse_mean_mbps": 7.905796683138551,
+        "fine_mean_mbps": 7.549956673007129,
+        "duration_s": 10.0,
+        "threshold_mbps": 15.0
+      },
+      {
+        "coarse_idx": 216,
+        "fine_idx": 146,
+        "coarse_coverage": 0.26666666666666666,
+        "fine_coverage": 0.3333333333333333,
+        "gap_pp": 6.666666666666665,
+        "coarse_mean_mbps": 6.030825200327284,
+        "fine_mean_mbps": 8.088938602325161,
+        "duration_s": 10.0,
+        "threshold_mbps": 15.0
+      },
+      {
+        "coarse_idx": 55,
+        "fine_idx": 55,
+        "coarse_coverage": 0.4666666666666667,
+        "fine_coverage": 0.4666666666666667,
+        "gap_pp": 0.0,
+        "coarse_mean_mbps": 9.408101964199814,
+        "fine_mean_mbps": 9.408101964199814,
+        "duration_s": 10.0,
+        "threshold_mbps": 15.0
+      }
+    ]
+  },
+  "warning": "Fine geometry and fine gain are environment-only. Common union safety mask is public to all policies; no signal information from fine graph.",
+  "files": {
+    "deployment_smoke.json": "5916aef10492e6ccad86278ee3927e4447b986235f3a39937fa2085b34729832",
+    "e001_scene_data.npz": "6430f3a8ef05f7cbcaa30ec71158dbc562a6b874f7363e79e4fe70912cd7e7b2",
+    "geometry/coarse/buildings.obj": "d66eaf8ba3c0dc2190e380307ee199f0fed98a8bacf02736de923b072fc349d6",
+    "geometry/coarse/scene.xml": "cd35b38aea55ad52585a6686e78ec0d6f5383de31d7da89828088fc1388d76a4",
+    "geometry/coarse/terrain.obj": "dda0c837fa92e027b16fd771bd34694e88ace7e4200e3bf0f37d4a6df143dcac",
+    "geometry/fine/buildings.obj": "53009dd2b1021ce464813a9c98f9364bf7d4e7e4322621a3f2f01bc5fb184cf4",
+    "geometry/fine/scene.xml": "cd35b38aea55ad52585a6686e78ec0d6f5383de31d7da89828088fc1388d76a4",
+    "geometry/fine/terrain.obj": "dda0c837fa92e027b16fd771bd34694e88ace7e4200e3bf0f37d4a6df143dcac",
+    "seed_1/e001_scene_data.npz": "dcb7793ac8275061574fa12adac5c05caef0ca5ff9b900dda22e9c09185342c8",
+    "seed_2/e001_scene_data.npz": "fccb040130dfd6b7d69f66f1b9fdbd5718d98ddd7472582200c535efb1c150dd"
+  },
+  "flight_graph": {
+    "edges": 383,
+    "components": 9,
+    "component_sizes": [
+      1,
+      234,
+      1,
+      1,
+      1,
+      15,
+      1,
+      1,
+      4
+    ],
+    "edge_length_m": 20,
+    "max_speed_mps": 10,
+    "edge_duration_s": 2,
+    "warning": "Sampled geometric clearance; no continuous RT along edges. Use explicitly labeled linear-power interpolation during travel, or request intermediate RT before strong physical claims. Restrict oracle to reachable component.",
+    "recommended_planning_mask": "largest common connected component, 234 sites; all six policies use the same mask and per-layout coarse initial site"
+  },
+  "reachable_precheck": [
+    {
+      "seed": 0,
+      "coarse_idx": 70,
+      "fine_idx": 162,
+      "coarse_xyz": [
+        -90.0,
+        -10.0,
+        45.0
+      ],
+      "fine_xyz": [
+        50.0,
+        -70.0,
+        45.0
+      ],
+      "coarse_coverage": 0.13333333333333333,
+      "fine_coverage": 0.6,
+      "gap_pp": 46.666666666666664,
+      "coarse_mean_mbps": 2.008086951049097,
+      "fine_mean_mbps": 7.905796683138551,
+      "duration_s": 10.0,
+      "threshold_mbps": 5.0
+    },
+    {
+      "seed": 1,
+      "coarse_idx": 148,
+      "fine_idx": 134,
+      "coarse_xyz": [
+        30.0,
+        -50.0,
+        45.0
+      ],
+      "fine_xyz": [
+        10.0,
+        -110.0,
+        45.0
+      ],
+      "coarse_coverage": 0.26666666666666666,
+      "fine_coverage": 0.6,
+      "gap_pp": 33.33333333333333,
+      "coarse_mean_mbps": 4.218299533833002,
+      "fine_mean_mbps": 8.513304883599789,
+      "duration_s": 10.0,
+      "threshold_mbps": 5.0
+    },
+    {
+      "seed": 2,
+      "coarse_idx": 41,
+      "fine_idx": 101,
+      "coarse_xyz": [
+        -130.0,
+        50.0,
+        45.0
+      ],
+      "fine_xyz": [
+        -50.0,
+        130.0,
+        45.0
+      ],
+      "coarse_coverage": 0.5333333333333333,
+      "fine_coverage": 0.8666666666666667,
+      "gap_pp": 33.333333333333336,
+      "coarse_mean_mbps": 8.10179109576429,
+      "fine_mean_mbps": 11.095838233527218,
+      "duration_s": 10.0,
+      "threshold_mbps": 5.0
+    }
+  ]
+}
