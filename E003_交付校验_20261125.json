@@ -1,0 +1,42 @@
+{
+  "edge_mid_45m.npz": {
+    "size": 104300,
+    "sha256": "c58794a2652c0aaeada7d865cea641c30b616571a35cb6168f7a7656be4c96cc"
+  },
+  "grid_3d.npz": {
+    "size": 285899,
+    "sha256": "5908e08443414c774c4b35bd9100ae32f830ef4a4e5abfd3e7f570d19c3d91ec"
+  },
+  "hotspots_45m.npz": {
+    "size": 157549,
+    "sha256": "96a6d64268db737969e2833869edd38a863c546fa5eb94161822a04d44c17ae4"
+  },
+  "convergence.npz": {
+    "size": 4842,
+    "sha256": "262a17a8381e7c5ea90763603fa319c11c8750020b008ffea508cf01a7927759"
+  },
+  "critical_edge_highcap.npz": {
+    "size": 3059,
+    "sha256": "c8c228f88bf294df81230c4deded766ab346222ff753e0fbd00a67cfbbfabb26"
+  },
+  "e003_meta.json": {
+    "size": 16500,
+    "sha256": "bb0f981eb7cf0b8496c4580d755d26dd9245165fa25635c3dee89a54c413342c"
+  },
+  "E003_数据与环境就绪说明_20261125.md": {
+    "size": 14418,
+    "sha256": "7e7a65f41da56d9e550cf13de99fac4531cbb768a735cff0ac11deafc7625d67"
+  },
+  "E003_SHA256SUMS_20261125.txt": {
+    "size": 3482,
+    "sha256": "9a4b2621857c7ae899a1754f0a4deab38439480d0562571d1be4faa1f4256fbb"
+  },
+  "E003_云端运行资产_20261125.zip": {
+    "size": 1706965,
+    "sha256": "17d69c6d50cc42ea9aac544ef07747e3ad812eec870926f537a33427bb8f6365"
+  },
+  "GPT_E001_E002联合审计意见_20261125.md": {
+    "size": 17818,
+    "sha256": "b7673fdd0a3f38ab1ea58ff710046e2209360f27aa1b664c88881585a530b267"
+  }
+}
