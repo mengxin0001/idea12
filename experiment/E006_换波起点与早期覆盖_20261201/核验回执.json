@@ -1,0 +1,80 @@
+{
+  "密集原热点复验": {
+    "runs": 144,
+    "actions": 12960,
+    "attempts": 64800,
+    "delivered": 64800
+  },
+  "稀疏分散复验": {
+    "runs": 144,
+    "actions": 12960,
+    "attempts": 17280,
+    "delivered": 13248
+  },
+  "稀疏原热点复验": {
+    "runs": 144,
+    "actions": 12960,
+    "attempts": 17280,
+    "delivered": 14208
+  },
+  "稀疏原热点开发": {
+    "runs": 198,
+    "actions": 17820,
+    "attempts": 23760,
+    "delivered": 19272
+  },
+  "稀疏重组一": {
+    "runs": 144,
+    "actions": 12960,
+    "attempts": 17280,
+    "delivered": 13344
+  },
+  "稀疏重组二": {
+    "runs": 144,
+    "actions": 12960,
+    "attempts": 17280,
+    "delivered": 13920
+  },
+  "门控分散": {
+    "runs": 72,
+    "actions": 6480,
+    "attempts": 8640,
+    "delivered": 7032
+  },
+  "门控原热点": {
+    "runs": 72,
+    "actions": 6480,
+    "attempts": 8640,
+    "delivered": 6768
+  },
+  "门控重组一": {
+    "runs": 72,
+    "actions": 6480,
+    "attempts": 8640,
+    "delivered": 6792
+  },
+  "门控重组二": {
+    "runs": 72,
+    "actions": 6480,
+    "attempts": 8640,
+    "delivered": 6888
+  },
+  "因果反事实": {
+    "focus": {
+      "compared_runs": 3,
+      "identical_before_seconds": 120
+    },
+    "reserve8": {
+      "compared_runs": 3,
+      "identical_before_seconds": 120
+    },
+    "reserve8_compact": {
+      "compared_runs": 3,
+      "identical_before_seconds": 120
+    },
+    "announce8": {
+      "compared_runs": 3,
+      "identical_before_seconds": 102
+    }
+  }
+}

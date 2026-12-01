@@ -1,0 +1,21 @@
+{
+  "layouts": [
+    "a",
+    "d",
+    "c"
+  ],
+  "reports": 4,
+  "drop": 0.2,
+  "seed": 13260,
+  "replicas": 3,
+  "methods": [
+    "e004",
+    "focus",
+    "focus_reset",
+    "tail_service",
+    "reserve3",
+    "reserve8",
+    "reserve8_reset",
+    "announce8"
+  ]
+}
