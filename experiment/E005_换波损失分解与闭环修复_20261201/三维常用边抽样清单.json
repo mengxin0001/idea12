@@ -1,0 +1,128 @@
+{
+  "0": [
+    {
+      "edge": 2230,
+      "seconds": 74,
+      "total_seconds": 1355
+    },
+    {
+      "edge": 2205,
+      "seconds": 56,
+      "total_seconds": 1355
+    },
+    {
+      "edge": 468,
+      "seconds": 54,
+      "total_seconds": 1355
+    },
+    {
+      "edge": 1440,
+      "seconds": 54,
+      "total_seconds": 1355
+    },
+    {
+      "edge": 2175,
+      "seconds": 46,
+      "total_seconds": 1355
+    },
+    {
+      "edge": 2229,
+      "seconds": 42,
+      "total_seconds": 1355
+    },
+    {
+      "edge": 2088,
+      "seconds": 36,
+      "total_seconds": 1355
+    },
+    {
+      "edge": 2106,
+      "seconds": 36,
+      "total_seconds": 1355
+    }
+  ],
+  "1": [
+    {
+      "edge": 1577,
+      "seconds": 135,
+      "total_seconds": 1190
+    },
+    {
+      "edge": 531,
+      "seconds": 66,
+      "total_seconds": 1190
+    },
+    {
+      "edge": 1576,
+      "seconds": 54,
+      "total_seconds": 1190
+    },
+    {
+      "edge": 1579,
+      "seconds": 42,
+      "total_seconds": 1190
+    },
+    {
+      "edge": 1582,
+      "seconds": 40,
+      "total_seconds": 1190
+    },
+    {
+      "edge": 1584,
+      "seconds": 40,
+      "total_seconds": 1190
+    },
+    {
+      "edge": 2176,
+      "seconds": 34,
+      "total_seconds": 1190
+    },
+    {
+      "edge": 2036,
+      "seconds": 30,
+      "total_seconds": 1190
+    }
+  ],
+  "2": [
+    {
+      "edge": 1328,
+      "seconds": 72,
+      "total_seconds": 1725
+    },
+    {
+      "edge": 1960,
+      "seconds": 72,
+      "total_seconds": 1725
+    },
+    {
+      "edge": 401,
+      "seconds": 54,
+      "total_seconds": 1725
+    },
+    {
+      "edge": 1259,
+      "seconds": 54,
+      "total_seconds": 1725
+    },
+    {
+      "edge": 1295,
+      "seconds": 54,
+      "total_seconds": 1725
+    },
+    {
+      "edge": 2211,
+      "seconds": 50,
+      "total_seconds": 1725
+    },
+    {
+      "edge": 2177,
+      "seconds": 46,
+      "total_seconds": 1725
+    },
+    {
+      "edge": 1629,
+      "seconds": 42,
+      "total_seconds": 1725
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "edges": 28,
+  "links_per_config": 420,
+  "results": [
+    {
+      "scene": "coarse",
+      "a": [
+        65536,
+        16
+      ],
+      "b": [
+        262144,
+        16
+      ],
+      "path_flip": 4,
+      "threshold_flip": 2,
+      "common_mae": 1.5639774799346924,
+      "common_p95": 10.430479049682617
+    },
+    {
+      "scene": "coarse",
+      "a": [
+        262144,
+        16
+      ],
+      "b": [
+        1048576,
+        16
+      ],
+      "path_flip": 3,
+      "threshold_flip": 1,
+      "common_mae": 1.0709116458892822,
+      "common_p95": 5.599996566772461
+    },
+    {
+      "scene": "coarse",
+      "a": [
+        262144,
+        16
+      ],
+      "b": [
+        262144,
+        8
+      ],
+      "path_flip": 0,
+      "threshold_flip": 0,
+      "common_mae": 0.06524311751127243,
+      "common_p95": 0.00492782611399889
+    },
+    {
+      "scene": "fine",
+      "a": [
+        65536,
+        16
+      ],
+      "b": [
+        262144,
+        16
+      ],
+      "path_flip": 9,
+      "threshold_flip": 6,
+      "common_mae": 2.4910292625427246,
+      "common_p95": 13.587043762207031
+    },
+    {
+      "scene": "fine",
+      "a": [
+        262144,
+        16
+      ],
+      "b": [
+        1048576,
+        16
+      ],
+      "path_flip": 3,
+      "threshold_flip": 1,
+      "common_mae": 1.7327539920806885,
+      "common_p95": 8.855907440185547
+    },
+    {
+      "scene": "fine",
+      "a": [
+        262144,
+        16
+      ],
+      "b": [
+        262144,
+        8
+      ],
+      "path_flip": 0,
+      "threshold_flip": 0,
+      "common_mae": 0.017365649342536926,
+      "common_p95": 0.018083954229950905
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "冻结热点": {
+    "runs": 216,
+    "actions": 19440,
+    "reports": 97200
+  },
+  "开发布局": {
+    "runs": 216,
+    "actions": 19440,
+    "reports": 97200
+  },
+  "新合成一": {
+    "runs": 144,
+    "actions": 12960,
+    "reports": 64800
+  },
+  "新合成二": {
+    "runs": 144,
+    "actions": 12960,
+    "reports": 64800
+  },
+  "混合热点": {
+    "runs": 216,
+    "actions": 19440,
+    "reports": 97200
+  },
+  "热点修复复验": {
+    "runs": 144,
+    "actions": 12960,
+    "reports": 64800
+  },
+  "稀疏热点": {
+    "runs": 144,
+    "actions": 12960,
+    "reports": 17280
+  },
+  "稀疏重组混合": {
+    "runs": 144,
+    "actions": 12960,
+    "reports": 17280
+  },
+  "稀疏重组热点": {
+    "runs": 144,
+    "actions": 12960,
+    "reports": 17280
+  },
+  "第二混合热点": {
+    "runs": 216,
+    "actions": 19440,
+    "reports": 97200
+  }
+}

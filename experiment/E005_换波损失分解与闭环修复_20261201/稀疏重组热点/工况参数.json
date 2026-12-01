@@ -1,0 +1,11 @@
+{
+  "reports_per_batch": 4,
+  "drop_prob": 0.2,
+  "seed": 9800,
+  "replicas": 3,
+  "layouts": [
+    "a",
+    "d",
+    "c"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "edges": 24,
+  "selected_actions_seconds": 1283,
+  "summary": {
+    "enhanced_ends-frozen_ends": {
+      "weighted_bias": 11.218498311249675,
+      "weighted_mae": 11.218498311249675,
+      "max_abs": 30.0
+    },
+    "enhanced_mid-enhanced_ends": {
+      "weighted_bias": 0.6858924395946995,
+      "weighted_mae": 3.159262146011951,
+      "max_abs": 13.33333333333333
+    },
+    "enhanced_mid-frozen_ends": {
+      "weighted_bias": 11.904390750844374,
+      "weighted_mae": 11.904390750844374,
+      "max_abs": 26.66666666666666
+    },
+    "enhanced_mid-enhanced_inner": {
+      "weighted_bias": 0.17320516151381454,
+      "weighted_mae": 1.4757079760976903,
+      "max_abs": 6.666666666666665
+    }
+  }
+}
