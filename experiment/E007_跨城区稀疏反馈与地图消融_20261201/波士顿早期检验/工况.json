@@ -1,0 +1,17 @@
+{
+  "scene": "boston",
+  "seeds": [
+    17100,
+    17101,
+    17102,
+    17103
+  ],
+  "budgets": [
+    "drop"
+  ],
+  "methods": [
+    "mixed_reset",
+    "mixed_persist",
+    "mixed_front_guard"
+  ]
+}

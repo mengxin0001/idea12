@@ -1,0 +1,15 @@
+﻿budget,policy,reference,metric,delta,lo,hi,wins,ties,losses
+drop,mixed_persist,mixed_reset,cov,0.4984567901234582,-1.2536491140736985,2.2505626943206147,15,0,9
+drop,mixed_persist,mixed_reset,w1,0.0,0.0,0.0,0,24,0
+drop,mixed_persist,mixed_reset,w23,0.7476851851851865,-1.8804736711105496,3.3758440414809225,15,0,9
+drop,mixed_persist,mixed_reset,p10,2.0972222222222214,-0.8938312970413946,5.0882757414858375,15,1,8
+drop,mixed_persist,mixed_reset,rate,0.04074417345072664,-0.08677879598616717,0.16826714288762046,14,0,10
+drop,mixed_persist,mixed_reset,travel,-35.0,-110.46639008830743,40.466390088307435,9,1,14
+drop,mixed_persist,mixed_reset,delivered,0.0,0.0,0.0,0,24,0
+drop,mixed_front_guard,mixed_persist,cov,0.033950617283950525,-0.3057090362479647,0.3736102708158658,2,21,1
+drop,mixed_front_guard,mixed_persist,w1,0.0,0.0,0.0,0,24,0
+drop,mixed_front_guard,mixed_persist,w23,0.05092592592592602,-0.45856355437194996,0.560415406223802,2,21,1
+drop,mixed_front_guard,mixed_persist,p10,-0.6805555555555557,-1.5201344325377968,0.1590233214266854,0,21,3
+drop,mixed_front_guard,mixed_persist,rate,-0.0004452478372150015,-0.023107979966191728,0.022217484291761725,1,21,2
+drop,mixed_front_guard,mixed_persist,travel,-0.4166666666666667,-29.33174509817923,28.498411764845894,2,21,1
+drop,mixed_front_guard,mixed_persist,delivered,0.0,0.0,0.0,0,24,0

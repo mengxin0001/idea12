@@ -1,0 +1,30 @@
+{
+  "projection_and_bounds": {
+    "scenegen_min_lat": "42.3565",
+    "scenegen_max_lat": "42.3715",
+    "scenegen_min_lon": "-71.109",
+    "scenegen_max_lon": "-71.078",
+    "scenegen_UTM_zone": "EPSG:32619"
+  },
+  "terrain_sha256": {
+    "coarse": [
+      "00f36c0991dea3fa16c7e96f6c85ffc3d4a37da827442be194b84dbd65370218"
+    ],
+    "fine": [
+      "00f36c0991dea3fa16c7e96f6c85ffc3d4a37da827442be194b84dbd65370218"
+    ]
+  },
+  "xml_sha256": {
+    "coarse": "92100f5c7d1cb32c109671a7bf1fe2efb5784aa8e5207d3b7f4caabcbb67e914",
+    "fine": "ee6929acbe4ad0ad364fb3f10f14d991fa276af2a13dfebdddb984b913398695"
+  },
+  "backend": "cuda_ad_mono_polarized",
+  "scene_root": "..\\CKM-Prior-Maps\\CambridgeMain",
+  "sample_points": 5451,
+  "node_count": 1514,
+  "edge_count": 3937,
+  "layouts": 3,
+  "users_per_layout": 15,
+  "safe_ground_fraction": 0.6067,
+  "seed": 20261207
+}

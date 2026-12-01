@@ -1,0 +1,15 @@
+{
+  "scene": "boston",
+  "seeds": [
+    16100,
+    16101,
+    16102,
+    16103
+  ],
+  "budgets": [
+    "dense",
+    "sparse",
+    "drop",
+    "extreme"
+  ]
+}
