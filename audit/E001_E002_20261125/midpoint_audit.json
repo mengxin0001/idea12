@@ -1,0 +1,98 @@
+[
+  {
+    "seed": 0,
+    "valid_edges": 359,
+    "coarse": {
+      "mid_gain_interp_bias_db": 5.749073028564453,
+      "mid_gain_mae_db": 7.5830793380737305,
+      "mid_gain_abs_p95_db": 39.51220703125,
+      "mid_rate_interp_mbps": 6.5378790081496,
+      "mid_rate_true_mbps": 6.070893166100347,
+      "mid_cov_interp_pct": 50.5292479108635,
+      "mid_cov_true_pct": 45.77530176415971,
+      "edges_interp_better_than_both_endpoints": 92,
+      "edges_rt_better_than_both_endpoints": 36,
+      "max_interp_edge_cov_pct": 80.0,
+      "max_rt_edge_cov_pct": 66.66666666666666,
+      "max_endpoint_cov_pct": 73.33333333333333
+    },
+    "fine": {
+      "mid_gain_interp_bias_db": 5.668177127838135,
+      "mid_gain_mae_db": 7.935032367706299,
+      "mid_gain_abs_p95_db": 39.61279296875,
+      "mid_rate_interp_mbps": 5.642592612111793,
+      "mid_rate_true_mbps": 5.142038218893134,
+      "mid_cov_interp_pct": 41.54131847725162,
+      "mid_cov_true_pct": 37.43732590529249,
+      "edges_interp_better_than_both_endpoints": 82,
+      "edges_rt_better_than_both_endpoints": 47,
+      "max_interp_edge_cov_pct": 66.66666666666666,
+      "max_rt_edge_cov_pct": 60.0,
+      "max_endpoint_cov_pct": 60.0
+    }
+  },
+  {
+    "seed": 1,
+    "valid_edges": 359,
+    "coarse": {
+      "mid_gain_interp_bias_db": 5.910867691040039,
+      "mid_gain_mae_db": 7.57084846496582,
+      "mid_gain_abs_p95_db": 37.503456115722656,
+      "mid_rate_interp_mbps": 5.803008646712963,
+      "mid_rate_true_mbps": 5.422428020686909,
+      "mid_cov_interp_pct": 44.21541318477252,
+      "mid_cov_true_pct": 40.57567316620242,
+      "edges_interp_better_than_both_endpoints": 62,
+      "edges_rt_better_than_both_endpoints": 21,
+      "max_interp_edge_cov_pct": 73.33333333333333,
+      "max_rt_edge_cov_pct": 60.0,
+      "max_endpoint_cov_pct": 66.66666666666666
+    },
+    "fine": {
+      "mid_gain_interp_bias_db": 5.799825668334961,
+      "mid_gain_mae_db": 8.572075843811035,
+      "mid_gain_abs_p95_db": 39.675960540771484,
+      "mid_rate_interp_mbps": 5.157366511368379,
+      "mid_rate_true_mbps": 4.787324288739849,
+      "mid_cov_interp_pct": 37.697307335190345,
+      "mid_cov_true_pct": 34.503249767873726,
+      "edges_interp_better_than_both_endpoints": 61,
+      "edges_rt_better_than_both_endpoints": 40,
+      "max_interp_edge_cov_pct": 66.66666666666666,
+      "max_rt_edge_cov_pct": 60.0,
+      "max_endpoint_cov_pct": 60.0
+    }
+  },
+  {
+    "seed": 2,
+    "valid_edges": 359,
+    "coarse": {
+      "mid_gain_interp_bias_db": 5.830263614654541,
+      "mid_gain_mae_db": 7.793055057525635,
+      "mid_gain_abs_p95_db": 39.26605224609375,
+      "mid_rate_interp_mbps": 6.723373206161013,
+      "mid_rate_true_mbps": 6.285545148309202,
+      "mid_cov_interp_pct": 50.28783658310121,
+      "mid_cov_true_pct": 46.016713091922,
+      "edges_interp_better_than_both_endpoints": 78,
+      "edges_rt_better_than_both_endpoints": 21,
+      "max_interp_edge_cov_pct": 80.0,
+      "max_rt_edge_cov_pct": 73.33333333333333,
+      "max_endpoint_cov_pct": 73.33333333333333
+    },
+    "fine": {
+      "mid_gain_interp_bias_db": 6.027409076690674,
+      "mid_gain_mae_db": 8.254876136779785,
+      "mid_gain_abs_p95_db": 41.36249542236328,
+      "mid_rate_interp_mbps": 6.125186269347645,
+      "mid_rate_true_mbps": 5.603312925501511,
+      "mid_cov_interp_pct": 44.71680594243269,
+      "mid_cov_true_pct": 39.68430826369545,
+      "edges_interp_better_than_both_endpoints": 96,
+      "edges_rt_better_than_both_endpoints": 38,
+      "max_interp_edge_cov_pct": 93.33333333333333,
+      "max_rt_edge_cov_pct": 80.0,
+      "max_endpoint_cov_pct": 86.66666666666667
+    }
+  }
+]

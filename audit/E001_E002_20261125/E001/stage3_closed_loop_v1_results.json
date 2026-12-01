@@ -1,0 +1,2032 @@
+{
+  "conditions": {
+    "120s_ideal": {
+      "layouts": {
+        "seed_0": {
+          "Oracle_Static": {
+            "coverage_pct": 60.0,
+            "mean_rate_mbps": 7.906
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 56.744,
+            "mean_rate_mbps": 5.642,
+            "p5_user_rate_mbps": 0.0,
+            "outage_prob_pct": 43.256,
+            "max_cont_outage_s": 120.0,
+            "jain_index": 0.5779,
+            "travel_dist_m": 200.0,
+            "moves": 10,
+            "unique_visited": 11,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 21
+          },
+          "Oracle_DP": {
+            "coverage_pct": 57.467,
+            "mean_rate_mbps": 5.705,
+            "travel_dist_m": 200.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 40.6,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.51,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.194,
+              "outage_prob_pct": 59.4,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.512,
+              "travel_dist_m": 380.0,
+              "moves": 19.0,
+              "unique_visited": 20.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.001
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 13.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 2.008,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 86.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.183,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 48.444,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 6.385,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.001,
+              "outage_prob_pct": 51.556,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.588,
+              "travel_dist_m": 520.0,
+              "moves": 26.0,
+              "unique_visited": 19.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.004
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 13.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 2.008,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 86.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.183,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.169,
+              "decision_ms_p95": 0.206,
+              "unvis_gain_mae_db": 9.908,
+              "site_cov_mae_pp": 12.28,
+              "spearman_rank": 0.253
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 48.311,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 6.331,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 1.107,
+              "outage_prob_pct": 51.689,
+              "max_cont_outage_s": 82.2,
+              "jain_index": 0.738,
+              "travel_dist_m": 760.0,
+              "moves": 38.0,
+              "unique_visited": 30.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 6.688,
+              "decision_ms_p95": 9.194,
+              "unvis_gain_mae_db": 8.682,
+              "site_cov_mae_pp": 6.64,
+              "spearman_rank": 0.66
+            }
+          }
+        },
+        "seed_1": {
+          "Oracle_Static": {
+            "coverage_pct": 60.0,
+            "mean_rate_mbps": 8.513
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 58.9,
+            "mean_rate_mbps": 8.331,
+            "p5_user_rate_mbps": 0.0,
+            "outage_prob_pct": 41.1,
+            "max_cont_outage_s": 120.0,
+            "jain_index": 0.5987,
+            "travel_dist_m": 120.0,
+            "moves": 6,
+            "unique_visited": 7,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 134
+          },
+          "Oracle_DP": {
+            "coverage_pct": 58.9,
+            "mean_rate_mbps": 8.331,
+            "travel_dist_m": 120.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 40.178,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.365,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 59.822,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.414,
+              "travel_dist_m": 40.0,
+              "moves": 2.0,
+              "unique_visited": 3.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 26.667,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 4.218,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 73.333,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.313,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 44.344,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.534,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.001,
+              "outage_prob_pct": 55.656,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.48,
+              "travel_dist_m": 260.0,
+              "moves": 13.0,
+              "unique_visited": 10.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.003
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 26.667,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 4.218,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 73.333,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.313,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.165,
+              "decision_ms_p95": 0.185,
+              "unvis_gain_mae_db": 9.804,
+              "site_cov_mae_pp": 11.74,
+              "spearman_rank": 0.395
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 54.833,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 7.704,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.005,
+              "outage_prob_pct": 45.167,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.584,
+              "travel_dist_m": 480.0,
+              "moves": 24.0,
+              "unique_visited": 22.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 5.924,
+              "decision_ms_p95": 6.943,
+              "unvis_gain_mae_db": 9.76,
+              "site_cov_mae_pp": 8.55,
+              "spearman_rank": 0.559
+            }
+          }
+        },
+        "seed_2": {
+          "Oracle_Static": {
+            "coverage_pct": 86.667,
+            "mean_rate_mbps": 11.096
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 83.533,
+            "mean_rate_mbps": 10.807,
+            "p5_user_rate_mbps": 0.189,
+            "outage_prob_pct": 16.467,
+            "max_cont_outage_s": 120.0,
+            "jain_index": 0.7807,
+            "travel_dist_m": 160.0,
+            "moves": 8,
+            "unique_visited": 9,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 101
+          },
+          "Oracle_DP": {
+            "coverage_pct": 85.678,
+            "mean_rate_mbps": 10.998,
+            "travel_dist_m": 1200.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 49.3,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 7.06,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.827,
+              "outage_prob_pct": 50.7,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.565,
+              "travel_dist_m": 200.0,
+              "moves": 10.0,
+              "unique_visited": 11.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.001
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 53.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.102,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 46.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 57.433,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.671,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 42.567,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.612,
+              "travel_dist_m": 340.0,
+              "moves": 17.0,
+              "unique_visited": 12.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.003
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 53.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.102,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 46.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.173,
+              "decision_ms_p95": 0.232,
+              "unvis_gain_mae_db": 9.843,
+              "site_cov_mae_pp": 12.93,
+              "spearman_rank": 0.529
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 68.1,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 9.051,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 1.831,
+              "outage_prob_pct": 31.9,
+              "max_cont_outage_s": 60.0,
+              "jain_index": 0.776,
+              "travel_dist_m": 880.0,
+              "moves": 44.0,
+              "unique_visited": 29.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 6.398,
+              "decision_ms_p95": 8.376,
+              "unvis_gain_mae_db": 10.289,
+              "site_cov_mae_pp": 10.23,
+              "spearman_rank": 0.578
+            }
+          }
+        }
+      },
+      "macro_avg": {
+        "B1_StatModel": {
+          "coverage_pct": 43.359,
+          "mean_rate_mbps": 5.978,
+          "p5_user_rate_mbps": 0.34,
+          "travel_dist_m": 206.7,
+          "gcr_vs_b2_pct": 34.72,
+          "gcr_vs_b3_pct": -41.15
+        },
+        "B2_CoarseStatic": {
+          "coverage_pct": 31.111,
+          "mean_rate_mbps": 4.776,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 0.0,
+          "gcr_vs_b2_pct": 0.0,
+          "gcr_vs_b3_pct": -116.2
+        },
+        "B3_Reactive": {
+          "coverage_pct": 50.074,
+          "mean_rate_mbps": 6.863,
+          "p5_user_rate_mbps": 0.001,
+          "travel_dist_m": 373.3,
+          "gcr_vs_b2_pct": 53.75,
+          "gcr_vs_b3_pct": 0.0
+        },
+        "B4_CoarseRolling": {
+          "coverage_pct": 31.111,
+          "mean_rate_mbps": 4.776,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 0.0,
+          "gcr_vs_b2_pct": 0.0,
+          "gcr_vs_b3_pct": -116.2
+        },
+        "Proposed_CKM_Rolling": {
+          "coverage_pct": 57.081,
+          "mean_rate_mbps": 7.695,
+          "p5_user_rate_mbps": 0.981,
+          "travel_dist_m": 706.7,
+          "gcr_vs_b2_pct": 73.61,
+          "gcr_vs_b3_pct": 42.94
+        },
+        "Oracle_MoveStay": {
+          "coverage_pct": 66.392,
+          "mean_rate_mbps": 8.26,
+          "p5_user_rate_mbps": 0.063,
+          "travel_dist_m": 160.0
+        },
+        "Oracle_DP": {
+          "coverage_pct": 67.348,
+          "mean_rate_mbps": 8.345
+        },
+        "Oracle_Static": {
+          "coverage_pct": 68.889,
+          "mean_rate_mbps": 9.172
+        }
+      }
+    },
+    "120s_realistic": {
+      "layouts": {
+        "seed_0": {
+          "Oracle_Static": {
+            "coverage_pct": 60.0,
+            "mean_rate_mbps": 7.906
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 56.744,
+            "mean_rate_mbps": 5.642,
+            "p5_user_rate_mbps": 0.0,
+            "outage_prob_pct": 43.256,
+            "max_cont_outage_s": 120.0,
+            "jain_index": 0.5779,
+            "travel_dist_m": 200.0,
+            "moves": 10,
+            "unique_visited": 11,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 21
+          },
+          "Oracle_DP": {
+            "coverage_pct": 57.467,
+            "mean_rate_mbps": 5.705,
+            "travel_dist_m": 200.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 40.6,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.51,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.194,
+              "outage_prob_pct": 59.4,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.512,
+              "travel_dist_m": 380.0,
+              "moves": 19.0,
+              "unique_visited": 20.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.001
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 13.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 2.008,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 86.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.183,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 48.747,
+              "coverage_pct_sd": 1.387,
+              "mean_rate_mbps": 6.411,
+              "mean_rate_mbps_sd": 0.103,
+              "p5_user_rate_mbps": 0.002,
+              "outage_prob_pct": 51.253,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.586,
+              "travel_dist_m": 496.0,
+              "moves": 24.8,
+              "unique_visited": 18.2,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.004
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 13.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 2.008,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 86.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.183,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.168,
+              "decision_ms_p95": 0.206,
+              "unvis_gain_mae_db": 9.908,
+              "site_cov_mae_pp": 12.28,
+              "spearman_rank": 0.253
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 50.045,
+              "coverage_pct_sd": 0.556,
+              "mean_rate_mbps": 6.583,
+              "mean_rate_mbps_sd": 0.13,
+              "p5_user_rate_mbps": 1.199,
+              "outage_prob_pct": 49.955,
+              "max_cont_outage_s": 93.0,
+              "jain_index": 0.737,
+              "travel_dist_m": 720.0,
+              "moves": 36.0,
+              "unique_visited": 31.8,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 7.299,
+              "decision_ms_p95": 10.059,
+              "unvis_gain_mae_db": 8.635,
+              "site_cov_mae_pp": 6.626,
+              "spearman_rank": 0.643
+            }
+          }
+        },
+        "seed_1": {
+          "Oracle_Static": {
+            "coverage_pct": 60.0,
+            "mean_rate_mbps": 8.513
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 58.9,
+            "mean_rate_mbps": 8.331,
+            "p5_user_rate_mbps": 0.0,
+            "outage_prob_pct": 41.1,
+            "max_cont_outage_s": 120.0,
+            "jain_index": 0.5987,
+            "travel_dist_m": 120.0,
+            "moves": 6,
+            "unique_visited": 7,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 134
+          },
+          "Oracle_DP": {
+            "coverage_pct": 58.9,
+            "mean_rate_mbps": 8.331,
+            "travel_dist_m": 120.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 40.178,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.365,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 59.822,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.414,
+              "travel_dist_m": 40.0,
+              "moves": 2.0,
+              "unique_visited": 3.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 26.667,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 4.218,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 73.333,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.313,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 43.722,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.491,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.001,
+              "outage_prob_pct": 56.278,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.486,
+              "travel_dist_m": 300.0,
+              "moves": 15.0,
+              "unique_visited": 11.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.004
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 26.667,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 4.218,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 73.333,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.313,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.165,
+              "decision_ms_p95": 0.185,
+              "unvis_gain_mae_db": 9.804,
+              "site_cov_mae_pp": 11.74,
+              "spearman_rank": 0.395
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 54.053,
+              "coverage_pct_sd": 0.585,
+              "mean_rate_mbps": 7.534,
+              "mean_rate_mbps_sd": 0.165,
+              "p5_user_rate_mbps": 0.083,
+              "outage_prob_pct": 45.947,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.59,
+              "travel_dist_m": 592.0,
+              "moves": 29.6,
+              "unique_visited": 25.6,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 6.285,
+              "decision_ms_p95": 7.786,
+              "unvis_gain_mae_db": 9.961,
+              "site_cov_mae_pp": 8.645,
+              "spearman_rank": 0.55
+            }
+          }
+        },
+        "seed_2": {
+          "Oracle_Static": {
+            "coverage_pct": 86.667,
+            "mean_rate_mbps": 11.096
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 83.533,
+            "mean_rate_mbps": 10.807,
+            "p5_user_rate_mbps": 0.189,
+            "outage_prob_pct": 16.467,
+            "max_cont_outage_s": 120.0,
+            "jain_index": 0.7807,
+            "travel_dist_m": 160.0,
+            "moves": 8,
+            "unique_visited": 9,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 101
+          },
+          "Oracle_DP": {
+            "coverage_pct": 85.678,
+            "mean_rate_mbps": 10.998,
+            "travel_dist_m": 1200.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 49.3,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 7.06,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.827,
+              "outage_prob_pct": 50.7,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.565,
+              "travel_dist_m": 200.0,
+              "moves": 10.0,
+              "unique_visited": 11.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.001
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 53.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.102,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 46.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 56.233,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.474,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.008,
+              "outage_prob_pct": 43.767,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.616,
+              "travel_dist_m": 380.0,
+              "moves": 19.0,
+              "unique_visited": 13.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.004
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 53.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.102,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 46.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 0.167,
+              "decision_ms_p95": 0.191,
+              "unvis_gain_mae_db": 9.843,
+              "site_cov_mae_pp": 12.93,
+              "spearman_rank": 0.529
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 62.648,
+              "coverage_pct_sd": 0.273,
+              "mean_rate_mbps": 8.748,
+              "mean_rate_mbps_sd": 0.173,
+              "p5_user_rate_mbps": 1.988,
+              "outage_prob_pct": 37.352,
+              "max_cont_outage_s": 60.8,
+              "jain_index": 0.773,
+              "travel_dist_m": 876.0,
+              "moves": 43.8,
+              "unique_visited": 26.4,
+              "measurements_count": 900.0,
+              "decision_ms_mean": 6.128,
+              "decision_ms_p95": 7.663,
+              "unvis_gain_mae_db": 10.179,
+              "site_cov_mae_pp": 10.597,
+              "spearman_rank": 0.562
+            }
+          }
+        }
+      },
+      "macro_avg": {
+        "B1_StatModel": {
+          "coverage_pct": 43.359,
+          "mean_rate_mbps": 5.978,
+          "p5_user_rate_mbps": 0.34,
+          "travel_dist_m": 206.7,
+          "gcr_vs_b2_pct": 34.72,
+          "gcr_vs_b3_pct": -36.9
+        },
+        "B2_CoarseStatic": {
+          "coverage_pct": 31.111,
+          "mean_rate_mbps": 4.776,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 0.0,
+          "gcr_vs_b2_pct": 0.0,
+          "gcr_vs_b3_pct": -109.7
+        },
+        "B3_Reactive": {
+          "coverage_pct": 49.567,
+          "mean_rate_mbps": 6.792,
+          "p5_user_rate_mbps": 0.004,
+          "travel_dist_m": 392.0,
+          "gcr_vs_b2_pct": 52.31,
+          "gcr_vs_b3_pct": -0.0
+        },
+        "B4_CoarseRolling": {
+          "coverage_pct": 31.111,
+          "mean_rate_mbps": 4.776,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 0.0,
+          "gcr_vs_b2_pct": 0.0,
+          "gcr_vs_b3_pct": -109.7
+        },
+        "Proposed_CKM_Rolling": {
+          "coverage_pct": 55.582,
+          "mean_rate_mbps": 7.622,
+          "p5_user_rate_mbps": 1.09,
+          "travel_dist_m": 729.3,
+          "gcr_vs_b2_pct": 69.36,
+          "gcr_vs_b3_pct": 35.75
+        },
+        "Oracle_MoveStay": {
+          "coverage_pct": 66.392,
+          "mean_rate_mbps": 8.26,
+          "p5_user_rate_mbps": 0.063,
+          "travel_dist_m": 160.0
+        },
+        "Oracle_DP": {
+          "coverage_pct": 67.348,
+          "mean_rate_mbps": 8.345
+        },
+        "Oracle_Static": {
+          "coverage_pct": 68.889,
+          "mean_rate_mbps": 9.172
+        }
+      }
+    },
+    "120s_sparse_8u": {
+      "layouts": {
+        "seed_0": {
+          "Oracle_Static": {
+            "coverage_pct": 60.0,
+            "mean_rate_mbps": 7.906
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 56.744,
+            "mean_rate_mbps": 5.642,
+            "p5_user_rate_mbps": 0.0,
+            "outage_prob_pct": 43.256,
+            "max_cont_outage_s": 120.0,
+            "jain_index": 0.5779,
+            "travel_dist_m": 200.0,
+            "moves": 10,
+            "unique_visited": 11,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 21
+          },
+          "Oracle_DP": {
+            "coverage_pct": 57.467,
+            "mean_rate_mbps": 5.705,
+            "travel_dist_m": 200.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 40.6,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.51,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.194,
+              "outage_prob_pct": 59.4,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.512,
+              "travel_dist_m": 380.0,
+              "moves": 19.0,
+              "unique_visited": 20.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.001
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 13.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 2.008,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 86.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.183,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 39.685,
+              "coverage_pct_sd": 1.813,
+              "mean_rate_mbps": 5.272,
+              "mean_rate_mbps_sd": 0.402,
+              "p5_user_rate_mbps": 0.001,
+              "outage_prob_pct": 60.315,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.528,
+              "travel_dist_m": 508.0,
+              "moves": 25.4,
+              "unique_visited": 17.8,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.002,
+              "decision_ms_p95": 0.004
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 13.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 2.008,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 86.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.183,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.167,
+              "decision_ms_p95": 0.191,
+              "unvis_gain_mae_db": 9.908,
+              "site_cov_mae_pp": 12.28,
+              "spearman_rank": 0.253
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 50.578,
+              "coverage_pct_sd": 0.919,
+              "mean_rate_mbps": 6.213,
+              "mean_rate_mbps_sd": 0.366,
+              "p5_user_rate_mbps": 0.91,
+              "outage_prob_pct": 49.422,
+              "max_cont_outage_s": 97.32,
+              "jain_index": 0.686,
+              "travel_dist_m": 772.0,
+              "moves": 38.6,
+              "unique_visited": 24.8,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 4.417,
+              "decision_ms_p95": 5.33,
+              "unvis_gain_mae_db": 8.812,
+              "site_cov_mae_pp": 7.635,
+              "spearman_rank": 0.571
+            }
+          }
+        },
+        "seed_1": {
+          "Oracle_Static": {
+            "coverage_pct": 60.0,
+            "mean_rate_mbps": 8.513
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 58.9,
+            "mean_rate_mbps": 8.331,
+            "p5_user_rate_mbps": 0.0,
+            "outage_prob_pct": 41.1,
+            "max_cont_outage_s": 120.0,
+            "jain_index": 0.5987,
+            "travel_dist_m": 120.0,
+            "moves": 6,
+            "unique_visited": 7,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 134
+          },
+          "Oracle_DP": {
+            "coverage_pct": 58.9,
+            "mean_rate_mbps": 8.331,
+            "travel_dist_m": 120.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 40.178,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.365,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 59.822,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.414,
+              "travel_dist_m": 40.0,
+              "moves": 2.0,
+              "unique_visited": 3.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 26.667,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 4.218,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 73.333,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.313,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 31.984,
+              "coverage_pct_sd": 6.432,
+              "mean_rate_mbps": 4.563,
+              "mean_rate_mbps_sd": 0.507,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 68.016,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.38,
+              "travel_dist_m": 284.0,
+              "moves": 14.2,
+              "unique_visited": 10.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.004
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 26.667,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 4.218,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 73.333,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.313,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.167,
+              "decision_ms_p95": 0.191,
+              "unvis_gain_mae_db": 9.804,
+              "site_cov_mae_pp": 11.74,
+              "spearman_rank": 0.395
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 51.259,
+              "coverage_pct_sd": 1.218,
+              "mean_rate_mbps": 6.998,
+              "mean_rate_mbps_sd": 0.221,
+              "p5_user_rate_mbps": 0.162,
+              "outage_prob_pct": 48.741,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.564,
+              "travel_dist_m": 796.0,
+              "moves": 39.8,
+              "unique_visited": 35.5,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 4.852,
+              "decision_ms_p95": 6.055,
+              "unvis_gain_mae_db": 10.219,
+              "site_cov_mae_pp": 8.872,
+              "spearman_rank": 0.561
+            }
+          }
+        },
+        "seed_2": {
+          "Oracle_Static": {
+            "coverage_pct": 86.667,
+            "mean_rate_mbps": 11.096
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 83.533,
+            "mean_rate_mbps": 10.807,
+            "p5_user_rate_mbps": 0.189,
+            "outage_prob_pct": 16.467,
+            "max_cont_outage_s": 120.0,
+            "jain_index": 0.7807,
+            "travel_dist_m": 160.0,
+            "moves": 8,
+            "unique_visited": 9,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 101
+          },
+          "Oracle_DP": {
+            "coverage_pct": 85.678,
+            "mean_rate_mbps": 10.998,
+            "travel_dist_m": 1200.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 49.3,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 7.06,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.827,
+              "outage_prob_pct": 50.7,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.565,
+              "travel_dist_m": 200.0,
+              "moves": 10.0,
+              "unique_visited": 11.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.001
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 53.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.102,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 46.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 51.089,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 7.112,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.013,
+              "outage_prob_pct": 48.911,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.563,
+              "travel_dist_m": 380.0,
+              "moves": 19.0,
+              "unique_visited": 16.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.007,
+              "decision_ms_p95": 0.004
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 53.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.102,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 46.667,
+              "max_cont_outage_s": 120.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 0.167,
+              "decision_ms_p95": 0.195,
+              "unvis_gain_mae_db": 9.843,
+              "site_cov_mae_pp": 12.93,
+              "spearman_rank": 0.529
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 64.118,
+              "coverage_pct_sd": 3.053,
+              "mean_rate_mbps": 8.778,
+              "mean_rate_mbps_sd": 0.371,
+              "p5_user_rate_mbps": 1.848,
+              "outage_prob_pct": 35.882,
+              "max_cont_outage_s": 72.0,
+              "jain_index": 0.749,
+              "travel_dist_m": 870.0,
+              "moves": 43.5,
+              "unique_visited": 28.2,
+              "measurements_count": 480.0,
+              "decision_ms_mean": 4.783,
+              "decision_ms_p95": 5.964,
+              "unvis_gain_mae_db": 10.038,
+              "site_cov_mae_pp": 10.763,
+              "spearman_rank": 0.573
+            }
+          }
+        }
+      },
+      "macro_avg": {
+        "B1_StatModel": {
+          "coverage_pct": 43.359,
+          "mean_rate_mbps": 5.978,
+          "p5_user_rate_mbps": 0.34,
+          "travel_dist_m": 206.7,
+          "gcr_vs_b2_pct": 34.72,
+          "gcr_vs_b3_pct": 9.58
+        },
+        "B2_CoarseStatic": {
+          "coverage_pct": 31.111,
+          "mean_rate_mbps": 4.776,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 0.0,
+          "gcr_vs_b2_pct": 0.0,
+          "gcr_vs_b3_pct": -38.5
+        },
+        "B3_Reactive": {
+          "coverage_pct": 40.919,
+          "mean_rate_mbps": 5.649,
+          "p5_user_rate_mbps": 0.005,
+          "travel_dist_m": 390.7,
+          "gcr_vs_b2_pct": 27.8,
+          "gcr_vs_b3_pct": -0.0
+        },
+        "B4_CoarseRolling": {
+          "coverage_pct": 31.111,
+          "mean_rate_mbps": 4.776,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 0.0,
+          "gcr_vs_b2_pct": 0.0,
+          "gcr_vs_b3_pct": -38.5
+        },
+        "Proposed_CKM_Rolling": {
+          "coverage_pct": 55.318,
+          "mean_rate_mbps": 7.33,
+          "p5_user_rate_mbps": 0.973,
+          "travel_dist_m": 812.7,
+          "gcr_vs_b2_pct": 68.61,
+          "gcr_vs_b3_pct": 56.53
+        },
+        "Oracle_MoveStay": {
+          "coverage_pct": 66.392,
+          "mean_rate_mbps": 8.26,
+          "p5_user_rate_mbps": 0.063,
+          "travel_dist_m": 160.0
+        },
+        "Oracle_DP": {
+          "coverage_pct": 67.348,
+          "mean_rate_mbps": 8.345
+        },
+        "Oracle_Static": {
+          "coverage_pct": 68.889,
+          "mean_rate_mbps": 9.172
+        }
+      }
+    },
+    "300s_ideal": {
+      "layouts": {
+        "seed_0": {
+          "Oracle_Static": {
+            "coverage_pct": 60.0,
+            "mean_rate_mbps": 7.906
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 58.698,
+            "mean_rate_mbps": 5.693,
+            "p5_user_rate_mbps": 0.0,
+            "outage_prob_pct": 41.302,
+            "max_cont_outage_s": 300.0,
+            "jain_index": 0.5638,
+            "travel_dist_m": 200.0,
+            "moves": 10,
+            "unique_visited": 11,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 21
+          },
+          "Oracle_DP": {
+            "coverage_pct": 58.987,
+            "mean_rate_mbps": 5.718,
+            "travel_dist_m": 200.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 40.24,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.451,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.122,
+              "outage_prob_pct": 59.76,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.437,
+              "travel_dist_m": 380.0,
+              "moves": 19.0,
+              "unique_visited": 20.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.001
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 13.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 2.008,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 86.667,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.183,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 51.378,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 6.667,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 48.622,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.556,
+              "travel_dist_m": 520.0,
+              "moves": 26.0,
+              "unique_visited": 19.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.003
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 13.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 2.008,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 86.667,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.183,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.163,
+              "decision_ms_p95": 0.181,
+              "unvis_gain_mae_db": 9.908,
+              "site_cov_mae_pp": 12.28,
+              "spearman_rank": 0.253
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 53.004,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 6.519,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.274,
+              "outage_prob_pct": 46.996,
+              "max_cont_outage_s": 276.6,
+              "jain_index": 0.647,
+              "travel_dist_m": 1160.0,
+              "moves": 58.0,
+              "unique_visited": 45.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 16.153,
+              "decision_ms_p95": 21.67,
+              "unvis_gain_mae_db": 8.583,
+              "site_cov_mae_pp": 5.73,
+              "spearman_rank": 0.738
+            }
+          }
+        },
+        "seed_1": {
+          "Oracle_Static": {
+            "coverage_pct": 60.0,
+            "mean_rate_mbps": 8.513
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 59.56,
+            "mean_rate_mbps": 8.44,
+            "p5_user_rate_mbps": 0.0,
+            "outage_prob_pct": 40.44,
+            "max_cont_outage_s": 300.0,
+            "jain_index": 0.5941,
+            "travel_dist_m": 120.0,
+            "moves": 6,
+            "unique_visited": 7,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 134
+          },
+          "Oracle_DP": {
+            "coverage_pct": 59.56,
+            "mean_rate_mbps": 8.44,
+            "travel_dist_m": 120.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 40.071,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.357,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 59.929,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.412,
+              "travel_dist_m": 40.0,
+              "moves": 2.0,
+              "unique_visited": 3.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 26.667,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 4.218,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 73.333,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.313,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 45.738,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.69,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.001,
+              "outage_prob_pct": 54.262,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.475,
+              "travel_dist_m": 260.0,
+              "moves": 13.0,
+              "unique_visited": 10.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.003
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 26.667,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 4.218,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 73.333,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.313,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.165,
+              "decision_ms_p95": 0.194,
+              "unvis_gain_mae_db": 9.804,
+              "site_cov_mae_pp": 11.74,
+              "spearman_rank": 0.395
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 58.138,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.229,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.002,
+              "outage_prob_pct": 41.862,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.592,
+              "travel_dist_m": 400.0,
+              "moves": 20.0,
+              "unique_visited": 14.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 6.908,
+              "decision_ms_p95": 7.168,
+              "unvis_gain_mae_db": 9.64,
+              "site_cov_mae_pp": 8.77,
+              "spearman_rank": 0.557
+            }
+          }
+        },
+        "seed_2": {
+          "Oracle_Static": {
+            "coverage_pct": 86.667,
+            "mean_rate_mbps": 11.096
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 85.413,
+            "mean_rate_mbps": 10.98,
+            "p5_user_rate_mbps": 0.131,
+            "outage_prob_pct": 14.587,
+            "max_cont_outage_s": 300.0,
+            "jain_index": 0.7864,
+            "travel_dist_m": 160.0,
+            "moves": 8,
+            "unique_visited": 9,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 101
+          },
+          "Oracle_DP": {
+            "coverage_pct": 87.071,
+            "mean_rate_mbps": 11.07,
+            "travel_dist_m": 3000.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 47.72,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 6.855,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.331,
+              "outage_prob_pct": 52.28,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 200.0,
+              "moves": 10.0,
+              "unique_visited": 11.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.001
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 53.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.102,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 46.667,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 58.973,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 9.113,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 41.027,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.604,
+              "travel_dist_m": 340.0,
+              "moves": 17.0,
+              "unique_visited": 12.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.003
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 53.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.102,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 46.667,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.165,
+              "decision_ms_p95": 0.203,
+              "unvis_gain_mae_db": 9.843,
+              "site_cov_mae_pp": 12.93,
+              "spearman_rank": 0.529
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 69.409,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 9.494,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.707,
+              "outage_prob_pct": 30.591,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.704,
+              "travel_dist_m": 980.0,
+              "moves": 49.0,
+              "unique_visited": 30.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 10.598,
+              "decision_ms_p95": 11.956,
+              "unvis_gain_mae_db": 10.159,
+              "site_cov_mae_pp": 10.37,
+              "spearman_rank": 0.575
+            }
+          }
+        }
+      },
+      "macro_avg": {
+        "B1_StatModel": {
+          "coverage_pct": 42.677,
+          "mean_rate_mbps": 5.888,
+          "p5_user_rate_mbps": 0.151,
+          "travel_dist_m": 206.7,
+          "gcr_vs_b2_pct": 31.45,
+          "gcr_vs_b3_pct": -58.97
+        },
+        "B2_CoarseStatic": {
+          "coverage_pct": 31.111,
+          "mean_rate_mbps": 4.776,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 0.0,
+          "gcr_vs_b2_pct": 0.0,
+          "gcr_vs_b3_pct": -131.89
+        },
+        "B3_Reactive": {
+          "coverage_pct": 52.03,
+          "mean_rate_mbps": 7.157,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 373.3,
+          "gcr_vs_b2_pct": 56.88,
+          "gcr_vs_b3_pct": 0.0
+        },
+        "B4_CoarseRolling": {
+          "coverage_pct": 31.111,
+          "mean_rate_mbps": 4.776,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 0.0,
+          "gcr_vs_b2_pct": 0.0,
+          "gcr_vs_b3_pct": -131.89
+        },
+        "Proposed_CKM_Rolling": {
+          "coverage_pct": 60.184,
+          "mean_rate_mbps": 8.081,
+          "p5_user_rate_mbps": 0.328,
+          "travel_dist_m": 846.7,
+          "gcr_vs_b2_pct": 79.05,
+          "gcr_vs_b3_pct": 51.41
+        },
+        "Oracle_MoveStay": {
+          "coverage_pct": 67.89,
+          "mean_rate_mbps": 8.371,
+          "p5_user_rate_mbps": 0.044,
+          "travel_dist_m": 160.0
+        },
+        "Oracle_DP": {
+          "coverage_pct": 68.539,
+          "mean_rate_mbps": 8.409
+        },
+        "Oracle_Static": {
+          "coverage_pct": 68.889,
+          "mean_rate_mbps": 9.172
+        }
+      }
+    },
+    "300s_realistic": {
+      "layouts": {
+        "seed_0": {
+          "Oracle_Static": {
+            "coverage_pct": 60.0,
+            "mean_rate_mbps": 7.906
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 58.698,
+            "mean_rate_mbps": 5.693,
+            "p5_user_rate_mbps": 0.0,
+            "outage_prob_pct": 41.302,
+            "max_cont_outage_s": 300.0,
+            "jain_index": 0.5638,
+            "travel_dist_m": 200.0,
+            "moves": 10,
+            "unique_visited": 11,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 21
+          },
+          "Oracle_DP": {
+            "coverage_pct": 58.987,
+            "mean_rate_mbps": 5.718,
+            "travel_dist_m": 200.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 40.24,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.451,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.122,
+              "outage_prob_pct": 59.76,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.437,
+              "travel_dist_m": 380.0,
+              "moves": 19.0,
+              "unique_visited": 20.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.001
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 13.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 2.008,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 86.667,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.183,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 51.499,
+              "coverage_pct_sd": 0.554,
+              "mean_rate_mbps": 6.677,
+              "mean_rate_mbps_sd": 0.041,
+              "p5_user_rate_mbps": 0.001,
+              "outage_prob_pct": 48.501,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.556,
+              "travel_dist_m": 496.0,
+              "moves": 24.8,
+              "unique_visited": 18.2,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.003
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 13.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 2.008,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 86.667,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.183,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.163,
+              "decision_ms_p95": 0.18,
+              "unvis_gain_mae_db": 9.908,
+              "site_cov_mae_pp": 12.28,
+              "spearman_rank": 0.253
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 56.065,
+              "coverage_pct_sd": 0.187,
+              "mean_rate_mbps": 6.841,
+              "mean_rate_mbps_sd": 0.017,
+              "p5_user_rate_mbps": 0.256,
+              "outage_prob_pct": 43.935,
+              "max_cont_outage_s": 287.56,
+              "jain_index": 0.637,
+              "travel_dist_m": 740.0,
+              "moves": 37.0,
+              "unique_visited": 35.4,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 10.732,
+              "decision_ms_p95": 12.592,
+              "unvis_gain_mae_db": 8.988,
+              "site_cov_mae_pp": 6.943,
+              "spearman_rank": 0.628
+            }
+          }
+        },
+        "seed_1": {
+          "Oracle_Static": {
+            "coverage_pct": 60.0,
+            "mean_rate_mbps": 8.513
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 59.56,
+            "mean_rate_mbps": 8.44,
+            "p5_user_rate_mbps": 0.0,
+            "outage_prob_pct": 40.44,
+            "max_cont_outage_s": 300.0,
+            "jain_index": 0.5941,
+            "travel_dist_m": 120.0,
+            "moves": 6,
+            "unique_visited": 7,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 134
+          },
+          "Oracle_DP": {
+            "coverage_pct": 59.56,
+            "mean_rate_mbps": 8.44,
+            "travel_dist_m": 120.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 40.071,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.357,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 59.929,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.412,
+              "travel_dist_m": 40.0,
+              "moves": 2.0,
+              "unique_visited": 3.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 26.667,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 4.218,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 73.333,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.313,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 45.489,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 5.673,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.001,
+              "outage_prob_pct": 54.511,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.478,
+              "travel_dist_m": 300.0,
+              "moves": 15.0,
+              "unique_visited": 11.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.002
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 26.667,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 4.218,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 73.333,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.313,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.164,
+              "decision_ms_p95": 0.184,
+              "unvis_gain_mae_db": 9.804,
+              "site_cov_mae_pp": 11.74,
+              "spearman_rank": 0.395
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 57.702,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.147,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.026,
+              "outage_prob_pct": 42.298,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.595,
+              "travel_dist_m": 480.0,
+              "moves": 24.0,
+              "unique_visited": 16.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 4.978,
+              "decision_ms_p95": 5.249,
+              "unvis_gain_mae_db": 9.759,
+              "site_cov_mae_pp": 8.848,
+              "spearman_rank": 0.545
+            }
+          }
+        },
+        "seed_2": {
+          "Oracle_Static": {
+            "coverage_pct": 86.667,
+            "mean_rate_mbps": 11.096
+          },
+          "Oracle_MoveStay": {
+            "coverage_pct": 85.413,
+            "mean_rate_mbps": 10.98,
+            "p5_user_rate_mbps": 0.131,
+            "outage_prob_pct": 14.587,
+            "max_cont_outage_s": 300.0,
+            "jain_index": 0.7864,
+            "travel_dist_m": 160.0,
+            "moves": 8,
+            "unique_visited": 9,
+            "measurements_count": 0,
+            "decision_ms_mean": 0.0,
+            "decision_ms_p95": 0.0,
+            "target_idx": 101
+          },
+          "Oracle_DP": {
+            "coverage_pct": 87.071,
+            "mean_rate_mbps": 11.07,
+            "travel_dist_m": 3000.0
+          },
+          "policies": {
+            "B1_StatModel": {
+              "coverage_pct": 47.72,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 6.855,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.331,
+              "outage_prob_pct": 52.28,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 200.0,
+              "moves": 10.0,
+              "unique_visited": 11.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.001
+            },
+            "B2_CoarseStatic": {
+              "coverage_pct": 53.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.102,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 46.667,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.0,
+              "decision_ms_p95": 0.0
+            },
+            "B3_Reactive": {
+              "coverage_pct": 58.493,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 9.035,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.003,
+              "outage_prob_pct": 41.507,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.605,
+              "travel_dist_m": 380.0,
+              "moves": 19.0,
+              "unique_visited": 13.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.001,
+              "decision_ms_p95": 0.003
+            },
+            "B4_CoarseRolling": {
+              "coverage_pct": 53.333,
+              "coverage_pct_sd": 0.0,
+              "mean_rate_mbps": 8.102,
+              "mean_rate_mbps_sd": 0.0,
+              "p5_user_rate_mbps": 0.0,
+              "outage_prob_pct": 46.667,
+              "max_cont_outage_s": 300.0,
+              "jain_index": 0.522,
+              "travel_dist_m": 0.0,
+              "moves": 0.0,
+              "unique_visited": 1.0,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 0.164,
+              "decision_ms_p95": 0.189,
+              "unvis_gain_mae_db": 9.843,
+              "site_cov_mae_pp": 12.93,
+              "spearman_rank": 0.529
+            },
+            "Proposed_CKM_Rolling": {
+              "coverage_pct": 69.12,
+              "coverage_pct_sd": 1.688,
+              "mean_rate_mbps": 9.593,
+              "mean_rate_mbps_sd": 0.085,
+              "p5_user_rate_mbps": 0.812,
+              "outage_prob_pct": 30.88,
+              "max_cont_outage_s": 253.6,
+              "jain_index": 0.707,
+              "travel_dist_m": 946.0,
+              "moves": 47.3,
+              "unique_visited": 28.9,
+              "measurements_count": 2250.0,
+              "decision_ms_mean": 7.814,
+              "decision_ms_p95": 9.129,
+              "unvis_gain_mae_db": 10.136,
+              "site_cov_mae_pp": 10.588,
+              "spearman_rank": 0.566
+            }
+          }
+        }
+      },
+      "macro_avg": {
+        "B1_StatModel": {
+          "coverage_pct": 42.677,
+          "mean_rate_mbps": 5.888,
+          "p5_user_rate_mbps": 0.151,
+          "travel_dist_m": 206.7,
+          "gcr_vs_b2_pct": 31.45,
+          "gcr_vs_b3_pct": -56.96
+        },
+        "B2_CoarseStatic": {
+          "coverage_pct": 31.111,
+          "mean_rate_mbps": 4.776,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 0.0,
+          "gcr_vs_b2_pct": 0.0,
+          "gcr_vs_b3_pct": -128.96
+        },
+        "B3_Reactive": {
+          "coverage_pct": 51.827,
+          "mean_rate_mbps": 7.128,
+          "p5_user_rate_mbps": 0.002,
+          "travel_dist_m": 392.0,
+          "gcr_vs_b2_pct": 56.33,
+          "gcr_vs_b3_pct": 0.0
+        },
+        "B4_CoarseRolling": {
+          "coverage_pct": 31.111,
+          "mean_rate_mbps": 4.776,
+          "p5_user_rate_mbps": 0.0,
+          "travel_dist_m": 0.0,
+          "gcr_vs_b2_pct": 0.0,
+          "gcr_vs_b3_pct": -128.96
+        },
+        "Proposed_CKM_Rolling": {
+          "coverage_pct": 60.962,
+          "mean_rate_mbps": 8.194,
+          "p5_user_rate_mbps": 0.365,
+          "travel_dist_m": 722.0,
+          "gcr_vs_b2_pct": 81.16,
+          "gcr_vs_b3_pct": 56.87
+        },
+        "Oracle_MoveStay": {
+          "coverage_pct": 67.89,
+          "mean_rate_mbps": 8.371,
+          "p5_user_rate_mbps": 0.044,
+          "travel_dist_m": 160.0
+        },
+        "Oracle_DP": {
+          "coverage_pct": 68.539,
+          "mean_rate_mbps": 8.409
+        },
+        "Oracle_Static": {
+          "coverage_pct": 68.889,
+          "mean_rate_mbps": 9.172
+        }
+      }
+    }
+  },
+  "b1_stat_init_standalone": {
+    "seed_0": {
+      "stat_idx": 136,
+      "coverage_pct": 40.0,
+      "mean_rate_mbps": 5.412
+    },
+    "seed_1": {
+      "stat_idx": 135,
+      "coverage_pct": 40.0,
+      "mean_rate_mbps": 5.352
+    },
+    "seed_2": {
+      "stat_idx": 122,
+      "coverage_pct": 46.67,
+      "mean_rate_mbps": 6.718
+    }
+  },
+  "elapsed_s": 81.57
+}

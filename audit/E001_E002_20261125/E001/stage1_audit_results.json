@@ -1,0 +1,370 @@
+{
+  "hash_checks": {
+    "deployment_smoke.json": {
+      "ok": true,
+      "actual": "5916aef10492e6ccad86278ee3927e4447b986235f3a39937fa2085b34729832"
+    },
+    "e001_scene_data.npz": {
+      "ok": true,
+      "actual": "6430f3a8ef05f7cbcaa30ec71158dbc562a6b874f7363e79e4fe70912cd7e7b2"
+    },
+    "geometry/coarse/buildings.obj": {
+      "ok": true,
+      "actual": "d66eaf8ba3c0dc2190e380307ee199f0fed98a8bacf02736de923b072fc349d6"
+    },
+    "geometry/coarse/scene.xml": {
+      "ok": true,
+      "actual": "cd35b38aea55ad52585a6686e78ec0d6f5383de31d7da89828088fc1388d76a4"
+    },
+    "geometry/coarse/terrain.obj": {
+      "ok": true,
+      "actual": "dda0c837fa92e027b16fd771bd34694e88ace7e4200e3bf0f37d4a6df143dcac"
+    },
+    "geometry/fine/buildings.obj": {
+      "ok": true,
+      "actual": "53009dd2b1021ce464813a9c98f9364bf7d4e7e4322621a3f2f01bc5fb184cf4"
+    },
+    "geometry/fine/scene.xml": {
+      "ok": true,
+      "actual": "cd35b38aea55ad52585a6686e78ec0d6f5383de31d7da89828088fc1388d76a4"
+    },
+    "geometry/fine/terrain.obj": {
+      "ok": true,
+      "actual": "dda0c837fa92e027b16fd771bd34694e88ace7e4200e3bf0f37d4a6df143dcac"
+    },
+    "seed_1/e001_scene_data.npz": {
+      "ok": true,
+      "actual": "dcb7793ac8275061574fa12adac5c05caef0ca5ff9b900dda22e9c09185342c8"
+    },
+    "seed_2/e001_scene_data.npz": {
+      "ok": true,
+      "actual": "fccb040130dfd6b7d69f66f1b9fdbd5718d98ddd7472582200c535efb1c150dd"
+    }
+  },
+  "physics_check": {
+    "bw_per_user_hz": 1333333.3333333333,
+    "tx_per_user_dbm": 11.239087409443187,
+    "noise_per_user_dbm": -105.750612633917,
+    "meta_noise_dbm": -105.750612633917,
+    "noise_diff_abs": 0.0,
+    "power_bw_double_alloc": false
+  },
+  "layouts": {
+    "seed_0": {
+      "shapes": {
+        "abs_grid_xyz": [
+          259,
+          3
+        ],
+        "gt_xyz": [
+          15,
+          3
+        ],
+        "coarse_gain_db": [
+          15,
+          259
+        ],
+        "fine_gain_db": [
+          15,
+          259
+        ],
+        "coarse_los_mask": [
+          15,
+          259
+        ],
+        "coarse_height_map": [
+          200,
+          200
+        ],
+        "map_bounds": [
+          6
+        ],
+        "flyable_mask_2d": [
+          20,
+          20
+        ],
+        "abs_grid_x": [
+          20
+        ],
+        "abs_grid_y": [
+          20
+        ],
+        "coarse_no_path_mask": [
+          15,
+          259
+        ],
+        "fine_no_path_mask": [
+          15,
+          259
+        ],
+        "flyable_edges": [
+          383,
+          2
+        ],
+        "flyable_component": [
+          259
+        ],
+        "planning_mask": [
+          259
+        ]
+      },
+      "edge_len_min_max": [
+        20.0,
+        20.0
+      ],
+      "n_components": 9,
+      "planning_mask_count": 234,
+      "mask_matches_lcc": true,
+      "coarse_nopath_pct": 13.8,
+      "fine_nopath_pct": 21.57,
+      "coarse_los_pct": 27.44,
+      "residual_all_mae_db": 19.535,
+      "residual_all_rmse_db": 30.308,
+      "residual_both_valid_mae_db": 16.348,
+      "residual_both_valid_rmse_db": 25.694,
+      "edge_residual_corr_all": 0.5842,
+      "edge_residual_corr_valid": 0.571,
+      "static_precheck": {
+        "coarse_idx": 70,
+        "fine_idx": 162,
+        "hops_c_to_f": 22,
+        "min_travel_s_c_to_f": 44,
+        "coarse_cov_pct": 13.33,
+        "fine_cov_pct": 60.0,
+        "gap_pp": 46.67,
+        "coarse_mean_mbps": 2.008,
+        "fine_mean_mbps": 7.906,
+        "matches_gpt_meta": true
+      },
+      "dynamic_oracle_120s": {
+        "duration_s": 120,
+        "start_idx": 70,
+        "final_idx": 21,
+        "coverage": 0.5746666666666668,
+        "mean_rate_mbps": 5.704738245259708,
+        "moves": 10,
+        "travel_dist_m": 200.0
+      },
+      "dynamic_oracle_300s": {
+        "duration_s": 300,
+        "start_idx": 70,
+        "final_idx": 21,
+        "coverage": 0.5898666666666667,
+        "mean_rate_mbps": 5.717821267141109,
+        "moves": 10,
+        "travel_dist_m": 200.0
+      }
+    },
+    "seed_1": {
+      "shapes": {
+        "abs_grid_xyz": [
+          259,
+          3
+        ],
+        "gt_xyz": [
+          15,
+          3
+        ],
+        "coarse_gain_db": [
+          15,
+          259
+        ],
+        "fine_gain_db": [
+          15,
+          259
+        ],
+        "coarse_los_mask": [
+          15,
+          259
+        ],
+        "coarse_height_map": [
+          200,
+          200
+        ],
+        "map_bounds": [
+          6
+        ],
+        "flyable_mask_2d": [
+          20,
+          20
+        ],
+        "abs_grid_x": [
+          20
+        ],
+        "abs_grid_y": [
+          20
+        ],
+        "coarse_no_path_mask": [
+          15,
+          259
+        ],
+        "fine_no_path_mask": [
+          15,
+          259
+        ],
+        "flyable_edges": [
+          383,
+          2
+        ],
+        "flyable_component": [
+          259
+        ],
+        "planning_mask": [
+          259
+        ]
+      },
+      "edge_len_min_max": [
+        20.0,
+        20.0
+      ],
+      "n_components": 9,
+      "planning_mask_count": 234,
+      "mask_matches_lcc": true,
+      "coarse_nopath_pct": 16.89,
+      "fine_nopath_pct": 24.56,
+      "coarse_los_pct": 25.2,
+      "residual_all_mae_db": 20.024,
+      "residual_all_rmse_db": 29.932,
+      "residual_both_valid_mae_db": 15.939,
+      "residual_both_valid_rmse_db": 24.188,
+      "edge_residual_corr_all": 0.6135,
+      "edge_residual_corr_valid": 0.5487,
+      "static_precheck": {
+        "coarse_idx": 148,
+        "fine_idx": 134,
+        "hops_c_to_f": 6,
+        "min_travel_s_c_to_f": 12,
+        "coarse_cov_pct": 26.67,
+        "fine_cov_pct": 60.0,
+        "gap_pp": 33.33,
+        "coarse_mean_mbps": 4.218,
+        "fine_mean_mbps": 8.513,
+        "matches_gpt_meta": true
+      },
+      "dynamic_oracle_120s": {
+        "duration_s": 120,
+        "start_idx": 148,
+        "final_idx": 134,
+        "coverage": 0.5890000000000002,
+        "mean_rate_mbps": 8.33063611205754,
+        "moves": 6,
+        "travel_dist_m": 120.0
+      },
+      "dynamic_oracle_300s": {
+        "duration_s": 300,
+        "start_idx": 148,
+        "final_idx": 134,
+        "coverage": 0.5956,
+        "mean_rate_mbps": 8.440237374982887,
+        "moves": 6,
+        "travel_dist_m": 120.0
+      }
+    },
+    "seed_2": {
+      "shapes": {
+        "abs_grid_xyz": [
+          259,
+          3
+        ],
+        "gt_xyz": [
+          15,
+          3
+        ],
+        "coarse_gain_db": [
+          15,
+          259
+        ],
+        "fine_gain_db": [
+          15,
+          259
+        ],
+        "coarse_los_mask": [
+          15,
+          259
+        ],
+        "coarse_height_map": [
+          200,
+          200
+        ],
+        "map_bounds": [
+          6
+        ],
+        "flyable_mask_2d": [
+          20,
+          20
+        ],
+        "abs_grid_x": [
+          20
+        ],
+        "abs_grid_y": [
+          20
+        ],
+        "coarse_no_path_mask": [
+          15,
+          259
+        ],
+        "fine_no_path_mask": [
+          15,
+          259
+        ],
+        "flyable_edges": [
+          383,
+          2
+        ],
+        "flyable_component": [
+          259
+        ],
+        "planning_mask": [
+          259
+        ]
+      },
+      "edge_len_min_max": [
+        20.0,
+        20.0
+      ],
+      "n_components": 9,
+      "planning_mask_count": 234,
+      "mask_matches_lcc": true,
+      "coarse_nopath_pct": 13.41,
+      "fine_nopath_pct": 23.63,
+      "coarse_los_pct": 29.32,
+      "residual_all_mae_db": 19.201,
+      "residual_all_rmse_db": 29.521,
+      "residual_both_valid_mae_db": 15.339,
+      "residual_both_valid_rmse_db": 24.3,
+      "edge_residual_corr_all": 0.5645,
+      "edge_residual_corr_valid": 0.5232,
+      "static_precheck": {
+        "coarse_idx": 41,
+        "fine_idx": 101,
+        "hops_c_to_f": 8,
+        "min_travel_s_c_to_f": 16,
+        "coarse_cov_pct": 53.33,
+        "fine_cov_pct": 86.67,
+        "gap_pp": 33.33,
+        "coarse_mean_mbps": 8.102,
+        "fine_mean_mbps": 11.096,
+        "matches_gpt_meta": true
+      },
+      "dynamic_oracle_120s": {
+        "duration_s": 120,
+        "start_idx": 41,
+        "final_idx": 101,
+        "coverage": 0.856777777777778,
+        "mean_rate_mbps": 10.998238281014554,
+        "moves": 60,
+        "travel_dist_m": 1200.0
+      },
+      "dynamic_oracle_300s": {
+        "duration_s": 300,
+        "start_idx": 41,
+        "final_idx": 101,
+        "coverage": 0.8707111111111109,
+        "mean_rate_mbps": 11.07014867728867,
+        "moves": 150,
+        "travel_dist_m": 3000.0
+      }
+    }
+  },
+  "all_hash_ok": true
+}

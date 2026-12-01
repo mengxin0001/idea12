@@ -1,0 +1,732 @@
+{
+  "status": "exploratory_legacy_budget_batch_sensitive",
+  "rt_batch_validation": {
+    "rt_128_batch_audit": {
+      "1048576": {
+        "mae_db": 2.4120936393737793,
+        "p95_db": 12.987204551696777,
+        "both_path_mae_db": 1.9449048042297363,
+        "full_no_path_pct": 2.5,
+        "small_no_path_pct": 1.25,
+        "flip_pct": 1.25
+      },
+      "4194304": {
+        "mae_db": 0.45220643281936646,
+        "p95_db": 1.282086968421936,
+        "both_path_mae_db": 0.4579305648803711,
+        "full_no_path_pct": 1.25,
+        "small_no_path_pct": 1.25,
+        "flip_pct": 0.0
+      }
+    },
+    "rt_642_batch_audit": {
+      "mae_db": 2.3021204471588135,
+      "p95_db": 10.097158432006836,
+      "both_path_mae_db": 1.8321118354797363,
+      "full_no_path_pct": 2.5,
+      "small_no_path_pct": 1.25,
+      "flip_pct": 1.25
+    },
+    "rt_batch_audit": {
+      "coarse": {
+        "production_replay": {
+          "mae_db": 0.010365200228989124,
+          "p95_db": 0.0016719817649573088,
+          "both_path_mae_db": 0.010769039392471313,
+          "no_path_a_pct": 3.75,
+          "no_path_b_pct": 3.75,
+          "flip_pct": 0.0
+        },
+        "batch_size_259_vs_16": {
+          "mae_db": 8.420402526855469,
+          "p95_db": 32.972476959228516,
+          "both_path_mae_db": 7.025115013122559,
+          "no_path_a_pct": 3.75,
+          "no_path_b_pct": 0.0,
+          "flip_pct": 3.75
+        },
+        "small_65k_vs_262k": {
+          "mae_db": 0.3855974078178406,
+          "p95_db": 2.4407951831817627,
+          "both_path_mae_db": 0.3855974078178406,
+          "no_path_a_pct": 0.0,
+          "no_path_b_pct": 0.0,
+          "flip_pct": 0.0
+        }
+      },
+      "fine": {
+        "production_replay": {
+          "mae_db": 0.4329988360404968,
+          "p95_db": 2.7628731727600098,
+          "both_path_mae_db": 0.1919475942850113,
+          "no_path_a_pct": 15.0,
+          "no_path_b_pct": 16.25,
+          "flip_pct": 1.25
+        },
+        "batch_size_259_vs_16": {
+          "mae_db": 16.211687088012695,
+          "p95_db": 52.96183776855469,
+          "both_path_mae_db": 11.181059837341309,
+          "no_path_a_pct": 16.25,
+          "no_path_b_pct": 2.5,
+          "flip_pct": 13.750000000000002
+        },
+        "small_65k_vs_262k": {
+          "mae_db": 3.101855516433716,
+          "p95_db": 12.48747444152832,
+          "both_path_mae_db": 2.3391213417053223,
+          "no_path_a_pct": 2.5,
+          "no_path_b_pct": 0.0,
+          "flip_pct": 2.5
+        }
+      }
+    },
+    "rt_capacity_audit": {
+      "262144": {
+        "mae_db": 6.3397626876831055,
+        "p95_db": 46.50776290893555,
+        "both_path_mae_db": 5.3044233322143555,
+        "full_no_path_pct": 5.0,
+        "small_no_path_pct": 2.5,
+        "flip_pct": 2.5
+      },
+      "1048576": {
+        "mae_db": 3.349799394607544,
+        "p95_db": 20.699825286865234,
+        "both_path_mae_db": 2.9066543579101562,
+        "full_no_path_pct": 2.5,
+        "small_no_path_pct": 1.25,
+        "flip_pct": 1.25
+      }
+    }
+  },
+  "critical_edge_highcap": {
+    "coverage_pct": [
+      [
+        [
+          60.0,
+          60.0,
+          60.0,
+          73.33333333333333,
+          66.66666666666666
+        ],
+        [
+          60.0,
+          60.0,
+          60.0,
+          73.33333333333333,
+          66.66666666666666
+        ]
+      ],
+      [
+        [
+          86.66666666666667,
+          80.0,
+          80.0,
+          73.33333333333333,
+          86.66666666666667
+        ],
+        [
+          86.66666666666667,
+          80.0,
+          80.0,
+          73.33333333333333,
+          86.66666666666667
+        ]
+      ]
+    ],
+    "gain_budget_mae_db": [
+      0.17056904733181,
+      0.6095457077026367
+    ],
+    "mean_rate_mbps": [
+      [
+        [
+          9.227411776661052,
+          9.00038678501362,
+          9.097960636451935,
+          9.517276606206336,
+          8.60760004863397
+        ],
+        [
+          9.242222166386314,
+          9.015942758840437,
+          9.118038914501144,
+          9.528580133463937,
+          8.617539786151648
+        ]
+      ],
+      [
+        [
+          11.636447288676779,
+          10.746837893027248,
+          10.680154826085534,
+          10.276212248682459,
+          10.710777644905498
+        ],
+        [
+          11.614334474084558,
+          10.734897922479373,
+          10.653108421900246,
+          10.259279427600381,
+          10.699204816679519
+        ]
+      ]
+    ]
+  },
+  "physical": {
+    "carrier_hz": 3500000000.0,
+    "bandwidth_hz": 20000000.0,
+    "tx_total_dbm": 23,
+    "noise_figure_db": 7,
+    "rt_samples": 65536,
+    "legacy_max_num_paths_per_src": 65536,
+    "max_depth": 4,
+    "gain": "incoherent path power sum, iso V, reciprocal scalar",
+    "backend": "llvm_ad_mono_polarized",
+    "no_path_floor_db": -180,
+    "los": true,
+    "specular_reflection": true,
+    "diffraction": true,
+    "edge_diffraction": true,
+    "refraction": false,
+    "diffuse_reflection": false
+  },
+  "coordinate_system": "B0 local metres, ROI [-200,200]²; geometry copied from E001",
+  "grid_3d": {
+    "nodes": 1063,
+    "edges": 2382,
+    "layers": {
+      "30": 235,
+      "45": 259,
+      "60": 277,
+      "75": 292
+    },
+    "component_sizes": [
+      1051,
+      4,
+      4,
+      4
+    ],
+    "reachable_nodes": 1051,
+    "horizontal_edges": 1611,
+    "vertical_edges": 771,
+    "max_horizontal_speed_mps": 10,
+    "max_vertical_speed_mps": 5
+  },
+  "hotspots": {
+    "seed_ids": [
+      3,
+      4,
+      5
+    ],
+    "anchors_xy": [
+      [
+        -110.0,
+        -110.0
+      ],
+      [
+        110.0,
+        -70.0
+      ],
+      [
+        10.0,
+        120.0
+      ]
+    ],
+    "static_users_per_layout": 15,
+    "height_m": 45,
+    "continuous_trajectory": false
+  },
+  "convergence": {
+    "coarse": {
+      "links": 240,
+      "mae_db": 0.7475797533988953,
+      "p95_db": 4.230286598205566,
+      "both_path_count": 240,
+      "both_path_mae_db": 0.7475797533988953,
+      "both_path_p95_db": 4.230286598205566,
+      "no_path_low_pct": 0.0,
+      "no_path_high_pct": 0.0,
+      "path_status_flip_pct": 0.0
+    },
+    "fine": {
+      "links": 240,
+      "mae_db": 1.932919979095459,
+      "p95_db": 11.071416854858398,
+      "both_path_count": 237,
+      "both_path_mae_db": 1.9573872089385986,
+      "both_path_p95_db": 11.076974868774414,
+      "no_path_low_pct": 1.25,
+      "no_path_high_pct": 0.8333333333333334,
+      "path_status_flip_pct": 0.4166666666666667
+    }
+  },
+  "fields": {
+    "edge_mid_45m.npz": {
+      "gt_xyz": {
+        "shape": [
+          3,
+          15,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "edge_mid_xyz": {
+        "shape": [
+          383,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "flyable_edges": {
+        "shape": [
+          383,
+          2
+        ],
+        "dtype": "int32",
+        "unit": "候选点行索引，无向边"
+      },
+      "coarse_edge_mid_gain_db": {
+        "shape": [
+          3,
+          15,
+          383
+        ],
+        "dtype": "float32",
+        "unit": "dB（非相干路径增益；-180为未获路径占位）"
+      },
+      "fine_edge_mid_gain_db": {
+        "shape": [
+          3,
+          15,
+          383
+        ],
+        "dtype": "float32",
+        "unit": "dB（非相干路径增益；-180为未获路径占位）"
+      },
+      "coarse_los_mask": {
+        "shape": [
+          3,
+          15,
+          383
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "coarse_no_path_mask": {
+        "shape": [
+          3,
+          15,
+          383
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "fine_no_path_mask": {
+        "shape": [
+          3,
+          15,
+          383
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      }
+    },
+    "grid_3d.npz": {
+      "abs_grid_xyz": {
+        "shape": [
+          1063,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "gt_xyz": {
+        "shape": [
+          3,
+          15,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "coarse_gain_db": {
+        "shape": [
+          3,
+          15,
+          1063
+        ],
+        "dtype": "float32",
+        "unit": "dB（非相干路径增益；-180为未获路径占位）"
+      },
+      "fine_gain_db": {
+        "shape": [
+          3,
+          15,
+          1063
+        ],
+        "dtype": "float32",
+        "unit": "dB（非相干路径增益；-180为未获路径占位）"
+      },
+      "coarse_los_mask": {
+        "shape": [
+          3,
+          15,
+          1063
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "coarse_no_path_mask": {
+        "shape": [
+          3,
+          15,
+          1063
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "fine_no_path_mask": {
+        "shape": [
+          3,
+          15,
+          1063
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "flyable_edges_3d": {
+        "shape": [
+          2382,
+          2
+        ],
+        "dtype": "int32",
+        "unit": "候选点行索引，无向边"
+      },
+      "flyable_component_3d": {
+        "shape": [
+          1063
+        ],
+        "dtype": "int32",
+        "unit": "连通分量标签"
+      },
+      "planning_mask_3d": {
+        "shape": [
+          1063
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "edge_length_m": {
+        "shape": [
+          2382
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "edge_duration_s": {
+        "shape": [
+          2382
+        ],
+        "dtype": "float64",
+        "unit": "s（水平10m/s，垂直5m/s）"
+      },
+      "coarse_height_map": {
+        "shape": [
+          200,
+          200
+        ],
+        "dtype": "float32",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "map_bounds": {
+        "shape": [
+          6
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "height_layers_m": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "e001_node_index": {
+        "shape": [
+          259
+        ],
+        "dtype": "int32",
+        "unit": "E001候选点行索引"
+      }
+    },
+    "hotspots_45m.npz": {
+      "seed_ids": {
+        "shape": [
+          3
+        ],
+        "dtype": "int64",
+        "unit": "用户布局编号"
+      },
+      "gt_xyz": {
+        "shape": [
+          3,
+          15,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "hotspot_anchor_xy": {
+        "shape": [
+          3,
+          2
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "abs_grid_xyz": {
+        "shape": [
+          259,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "edge_mid_xyz": {
+        "shape": [
+          383,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "flyable_edges": {
+        "shape": [
+          383,
+          2
+        ],
+        "dtype": "int32",
+        "unit": "候选点行索引，无向边"
+      },
+      "planning_mask": {
+        "shape": [
+          259
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "coarse_gain_db": {
+        "shape": [
+          3,
+          15,
+          259
+        ],
+        "dtype": "float32",
+        "unit": "dB（非相干路径增益；-180为未获路径占位）"
+      },
+      "fine_gain_db": {
+        "shape": [
+          3,
+          15,
+          259
+        ],
+        "dtype": "float32",
+        "unit": "dB（非相干路径增益；-180为未获路径占位）"
+      },
+      "coarse_los_mask": {
+        "shape": [
+          3,
+          15,
+          259
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "coarse_no_path_mask": {
+        "shape": [
+          3,
+          15,
+          259
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "fine_no_path_mask": {
+        "shape": [
+          3,
+          15,
+          259
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "coarse_edge_mid_gain_db": {
+        "shape": [
+          3,
+          15,
+          383
+        ],
+        "dtype": "float32",
+        "unit": "dB（非相干路径增益；-180为未获路径占位）"
+      },
+      "fine_edge_mid_gain_db": {
+        "shape": [
+          3,
+          15,
+          383
+        ],
+        "dtype": "float32",
+        "unit": "dB（非相干路径增益；-180为未获路径占位）"
+      },
+      "coarse_edge_mid_no_path_mask": {
+        "shape": [
+          3,
+          15,
+          383
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "fine_edge_mid_no_path_mask": {
+        "shape": [
+          3,
+          15,
+          383
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      }
+    },
+    "convergence.npz": {
+      "gt_xyz": {
+        "shape": [
+          15,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "node_indices": {
+        "shape": [
+          16
+        ],
+        "dtype": "int64",
+        "unit": "E001候选点行索引"
+      },
+      "abs_grid_xyz": {
+        "shape": [
+          16,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "gain_db": {
+        "shape": [
+          2,
+          2,
+          15,
+          16
+        ],
+        "dtype": "float32",
+        "unit": "dB（非相干路径增益；-180为未获路径占位）"
+      },
+      "no_path_mask": {
+        "shape": [
+          2,
+          2,
+          15,
+          16
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "samples_per_src": {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "unit": "射线样本数/源"
+      }
+    },
+    "critical_edge_highcap.npz": {
+      "gt_xyz": {
+        "shape": [
+          15,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "xyz": {
+        "shape": [
+          5,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "m（B0米制局部坐标/高度/长度）"
+      },
+      "endpoint_indices": {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "unit": "无量纲索引/标识"
+      },
+      "alpha": {
+        "shape": [
+          5
+        ],
+        "dtype": "float64",
+        "unit": "无量纲索引/标识"
+      },
+      "gain_db": {
+        "shape": [
+          2,
+          2,
+          15,
+          5
+        ],
+        "dtype": "float32",
+        "unit": "dB（非相干路径增益；-180为未获路径占位）"
+      },
+      "los_mask": {
+        "shape": [
+          2,
+          2,
+          15,
+          5
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "no_path_mask": {
+        "shape": [
+          2,
+          2,
+          15,
+          5
+        ],
+        "dtype": "bool",
+        "unit": "布尔；True为该属性成立"
+      },
+      "samples_per_src": {
+        "shape": [
+          2
+        ],
+        "dtype": "int64",
+        "unit": "射线样本数/源"
+      },
+      "max_num_paths_per_src": {
+        "shape": [],
+        "dtype": "int64",
+        "unit": "无量纲索引/标识"
+      }
+    }
+  }
+}

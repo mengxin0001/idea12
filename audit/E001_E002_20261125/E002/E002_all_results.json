@@ -1,0 +1,761 @@
+{
+  "E002_A_single_wave_v3": {
+    "120s_realistic": {
+      "macro_avg": {
+        "coverage_pct": 57.446,
+        "mean_rate_mbps": 7.772,
+        "travel_dist_m": 283.3
+      },
+      "layouts": {
+        "seed_0": {
+          "coverage_pct": 49.787,
+          "coverage_sd": 6.072,
+          "mean_rate_mbps": 5.64,
+          "travel_dist_m": 400.0
+        },
+        "seed_1": {
+          "coverage_pct": 58.344,
+          "coverage_sd": 0.0,
+          "mean_rate_mbps": 8.256,
+          "travel_dist_m": 160.0
+        },
+        "seed_2": {
+          "coverage_pct": 64.206,
+          "coverage_sd": 1.662,
+          "mean_rate_mbps": 9.421,
+          "travel_dist_m": 290.0
+        }
+      }
+    },
+    "300s_realistic": {
+      "macro_avg": {
+        "coverage_pct": 60.989,
+        "mean_rate_mbps": 8.278,
+        "travel_dist_m": 286.7
+      },
+      "layouts": {
+        "seed_0": {
+          "coverage_pct": 57.359,
+          "coverage_sd": 0.936,
+          "mean_rate_mbps": 6.37,
+          "travel_dist_m": 460.0
+        },
+        "seed_1": {
+          "coverage_pct": 59.338,
+          "coverage_sd": 0.0,
+          "mean_rate_mbps": 8.411,
+          "travel_dist_m": 160.0
+        },
+        "seed_2": {
+          "coverage_pct": 66.27,
+          "coverage_sd": 0.149,
+          "mean_rate_mbps": 10.053,
+          "travel_dist_m": 240.0
+        }
+      }
+    }
+  },
+  "E002_B_multiwave_360s": {
+    "macro_avg": {
+      "B2_CoarseReinit": {
+        "coverage_pct": 32.964,
+        "wave1_cov_pct": 31.111,
+        "wave23_cov_pct": 33.891,
+        "mean_rate_mbps": 4.936,
+        "travel_dist_m": 560.0,
+        "wave23_dist_m": 560.0,
+        "ws23_spearman": 0.3924,
+        "ws23_best_true_cov_pct": 31.11,
+        "gcr_all_vs_b2": -0.0,
+        "gcr_all_vs_b3": -85.95,
+        "gcr_w23_vs_b2": 0.0,
+        "gcr_w23_vs_b3": -75.53
+      },
+      "B3_Reactive_Reset": {
+        "coverage_pct": 48.237,
+        "wave1_cov_pct": 49.458,
+        "wave23_cov_pct": 47.627,
+        "mean_rate_mbps": 6.526,
+        "travel_dist_m": 1198.7,
+        "wave23_dist_m": 796.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null,
+        "gcr_all_vs_b2": 46.22,
+        "gcr_all_vs_b3": -0.0,
+        "gcr_w23_vs_b2": 43.03,
+        "gcr_w23_vs_b3": -0.0
+      },
+      "M_SpatialOnly": {
+        "coverage_pct": 53.491,
+        "wave1_cov_pct": 57.765,
+        "wave23_cov_pct": 51.353,
+        "mean_rate_mbps": 6.919,
+        "travel_dist_m": 1542.7,
+        "wave23_dist_m": 1098.7,
+        "ws23_spearman": 0.3924,
+        "ws23_best_true_cov_pct": 31.11,
+        "gcr_all_vs_b2": 62.12,
+        "gcr_all_vs_b3": 29.57,
+        "gcr_w23_vs_b2": 54.7,
+        "gcr_w23_vs_b3": 20.48
+      },
+      "M_VoxelSpatial_Reset": {
+        "coverage_pct": 54.136,
+        "wave1_cov_pct": 58.069,
+        "wave23_cov_pct": 52.17,
+        "mean_rate_mbps": 7.17,
+        "travel_dist_m": 1138.7,
+        "wave23_dist_m": 854.0,
+        "ws23_spearman": 0.3924,
+        "ws23_best_true_cov_pct": 31.11,
+        "gcr_all_vs_b2": 64.07,
+        "gcr_all_vs_b3": 33.2,
+        "gcr_w23_vs_b2": 57.26,
+        "gcr_w23_vs_b3": 24.98
+      },
+      "Proposed_VoxelSpatial_Persist": {
+        "coverage_pct": 54.004,
+        "wave1_cov_pct": 58.069,
+        "wave23_cov_pct": 51.972,
+        "mean_rate_mbps": 7.233,
+        "travel_dist_m": 1123.3,
+        "wave23_dist_m": 838.7,
+        "ws23_spearman": 0.5396,
+        "ws23_best_true_cov_pct": 43.22,
+        "gcr_all_vs_b2": 63.67,
+        "gcr_all_vs_b3": 32.45,
+        "gcr_w23_vs_b2": 56.64,
+        "gcr_w23_vs_b3": 23.89
+      },
+      "Oracle_MultiWave": {
+        "coverage_pct": 66.007,
+        "wave1_cov_pct": 66.392,
+        "wave23_cov_pct": 65.815,
+        "mean_rate_mbps": 7.825,
+        "travel_dist_m": 516.7,
+        "wave23_dist_m": 356.7,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null,
+        "gcr_all_vs_b2": null,
+        "gcr_all_vs_b3": null,
+        "gcr_w23_vs_b2": null,
+        "gcr_w23_vs_b3": null
+      },
+      "Proposed_Persist_Calibrated": {
+        "coverage_pct": 54.031,
+        "wave1_cov_pct": 59.238,
+        "wave23_cov_pct": 51.428,
+        "mean_rate_mbps": 7.254,
+        "travel_dist_m": 1134.0,
+        "wave23_dist_m": 879.3,
+        "ws23_spearman": 0.5138,
+        "ws23_best_true_cov_pct": 40.33,
+        "gcr_all_vs_b2": 63.76,
+        "gcr_all_vs_b3": 32.61,
+        "gcr_w23_vs_b2": 54.93,
+        "gcr_w23_vs_b3": 20.9
+      }
+    },
+    "per_perm": [
+      {
+        "perm": "S0->S1->S2",
+        "policy": "B2_CoarseReinit",
+        "coverage_pct": 32.248,
+        "wave1_cov_pct": 13.333,
+        "wave23_cov_pct": 41.706,
+        "mean_rate_mbps": 4.789,
+        "travel_dist_m": 740.0,
+        "wave23_dist_m": 740.0,
+        "ws23_spearman": 0.4621,
+        "ws23_best_true_cov_pct": 40.0
+      },
+      {
+        "perm": "S0->S1->S2",
+        "policy": "B3_Reactive_Reset",
+        "coverage_pct": 51.647,
+        "wave1_cov_pct": 48.747,
+        "wave23_cov_pct": 53.098,
+        "mean_rate_mbps": 6.887,
+        "travel_dist_m": 1348.0,
+        "wave23_dist_m": 852.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S0->S1->S2",
+        "policy": "M_SpatialOnly",
+        "coverage_pct": 50.381,
+        "wave1_cov_pct": 52.3,
+        "wave23_cov_pct": 49.422,
+        "mean_rate_mbps": 6.277,
+        "travel_dist_m": 1852.0,
+        "wave23_dist_m": 1404.0,
+        "ws23_spearman": 0.4621,
+        "ws23_best_true_cov_pct": 40.0
+      },
+      {
+        "perm": "S0->S1->S2",
+        "policy": "M_VoxelSpatial_Reset",
+        "coverage_pct": 51.188,
+        "wave1_cov_pct": 49.409,
+        "wave23_cov_pct": 52.078,
+        "mean_rate_mbps": 6.613,
+        "travel_dist_m": 1384.0,
+        "wave23_dist_m": 952.0,
+        "ws23_spearman": 0.4621,
+        "ws23_best_true_cov_pct": 40.0
+      },
+      {
+        "perm": "S0->S1->S2",
+        "policy": "Proposed_VoxelSpatial_Persist",
+        "coverage_pct": 51.035,
+        "wave1_cov_pct": 49.409,
+        "wave23_cov_pct": 51.849,
+        "mean_rate_mbps": 6.558,
+        "travel_dist_m": 1180.0,
+        "wave23_dist_m": 748.0,
+        "ws23_spearman": 0.6432,
+        "ws23_best_true_cov_pct": 46.67
+      },
+      {
+        "perm": "S0->S1->S2",
+        "policy": "Oracle_MultiWave",
+        "coverage_pct": 66.033,
+        "wave1_cov_pct": 56.744,
+        "wave23_cov_pct": 70.678,
+        "mean_rate_mbps": 7.572,
+        "travel_dist_m": 500.0,
+        "wave23_dist_m": 300.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S0->S2->S1",
+        "policy": "B2_CoarseReinit",
+        "coverage_pct": 31.73,
+        "wave1_cov_pct": 13.333,
+        "wave23_cov_pct": 40.928,
+        "mean_rate_mbps": 4.762,
+        "travel_dist_m": 440.0,
+        "wave23_dist_m": 440.0,
+        "ws23_spearman": 0.4621,
+        "ws23_best_true_cov_pct": 40.0
+      },
+      {
+        "perm": "S0->S2->S1",
+        "policy": "B3_Reactive_Reset",
+        "coverage_pct": 50.274,
+        "wave1_cov_pct": 48.089,
+        "wave23_cov_pct": 51.367,
+        "mean_rate_mbps": 7.023,
+        "travel_dist_m": 1356.0,
+        "wave23_dist_m": 796.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S0->S2->S1",
+        "policy": "M_SpatialOnly",
+        "coverage_pct": 52.569,
+        "wave1_cov_pct": 52.3,
+        "wave23_cov_pct": 52.703,
+        "mean_rate_mbps": 6.861,
+        "travel_dist_m": 1424.0,
+        "wave23_dist_m": 976.0,
+        "ws23_spearman": 0.462,
+        "ws23_best_true_cov_pct": 40.0
+      },
+      {
+        "perm": "S0->S2->S1",
+        "policy": "M_VoxelSpatial_Reset",
+        "coverage_pct": 53.733,
+        "wave1_cov_pct": 53.076,
+        "wave23_cov_pct": 54.061,
+        "mean_rate_mbps": 6.932,
+        "travel_dist_m": 896.0,
+        "wave23_dist_m": 532.0,
+        "ws23_spearman": 0.462,
+        "ws23_best_true_cov_pct": 40.0
+      },
+      {
+        "perm": "S0->S2->S1",
+        "policy": "Proposed_VoxelSpatial_Persist",
+        "coverage_pct": 56.581,
+        "wave1_cov_pct": 53.076,
+        "wave23_cov_pct": 58.333,
+        "mean_rate_mbps": 7.488,
+        "travel_dist_m": 972.0,
+        "wave23_dist_m": 608.0,
+        "ws23_spearman": 0.6223,
+        "ws23_best_true_cov_pct": 58.67
+      },
+      {
+        "perm": "S0->S2->S1",
+        "policy": "Oracle_MultiWave",
+        "coverage_pct": 66.407,
+        "wave1_cov_pct": 56.744,
+        "wave23_cov_pct": 71.239,
+        "mean_rate_mbps": 7.601,
+        "travel_dist_m": 420.0,
+        "wave23_dist_m": 220.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S1->S0->S2",
+        "policy": "B2_CoarseReinit",
+        "coverage_pct": 34.374,
+        "wave1_cov_pct": 26.667,
+        "wave23_cov_pct": 38.228,
+        "mean_rate_mbps": 5.184,
+        "travel_dist_m": 500.0,
+        "wave23_dist_m": 500.0,
+        "ws23_spearman": 0.3909,
+        "ws23_best_true_cov_pct": 33.33
+      },
+      {
+        "perm": "S1->S0->S2",
+        "policy": "B3_Reactive_Reset",
+        "coverage_pct": 50.606,
+        "wave1_cov_pct": 43.722,
+        "wave23_cov_pct": 54.049,
+        "mean_rate_mbps": 6.352,
+        "travel_dist_m": 1072.0,
+        "wave23_dist_m": 772.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S1->S0->S2",
+        "policy": "M_SpatialOnly",
+        "coverage_pct": 56.804,
+        "wave1_cov_pct": 48.398,
+        "wave23_cov_pct": 61.006,
+        "mean_rate_mbps": 7.421,
+        "travel_dist_m": 1252.0,
+        "wave23_dist_m": 656.0,
+        "ws23_spearman": 0.3909,
+        "ws23_best_true_cov_pct": 33.33
+      },
+      {
+        "perm": "S1->S0->S2",
+        "policy": "M_VoxelSpatial_Reset",
+        "coverage_pct": 60.424,
+        "wave1_cov_pct": 58.344,
+        "wave23_cov_pct": 61.465,
+        "mean_rate_mbps": 8.368,
+        "travel_dist_m": 832.0,
+        "wave23_dist_m": 672.0,
+        "ws23_spearman": 0.3909,
+        "ws23_best_true_cov_pct": 33.33
+      },
+      {
+        "perm": "S1->S0->S2",
+        "policy": "Proposed_VoxelSpatial_Persist",
+        "coverage_pct": 56.148,
+        "wave1_cov_pct": 58.344,
+        "wave23_cov_pct": 55.051,
+        "mean_rate_mbps": 7.533,
+        "travel_dist_m": 932.0,
+        "wave23_dist_m": 772.0,
+        "ws23_spearman": 0.4897,
+        "ws23_best_true_cov_pct": 46.66
+      },
+      {
+        "perm": "S1->S0->S2",
+        "policy": "Oracle_MultiWave",
+        "coverage_pct": 66.3,
+        "wave1_cov_pct": 58.9,
+        "wave23_cov_pct": 70.0,
+        "mean_rate_mbps": 8.689,
+        "travel_dist_m": 520.0,
+        "wave23_dist_m": 400.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S1->S2->S0",
+        "policy": "B2_CoarseReinit",
+        "coverage_pct": 32.541,
+        "wave1_cov_pct": 26.667,
+        "wave23_cov_pct": 35.478,
+        "mean_rate_mbps": 4.897,
+        "travel_dist_m": 440.0,
+        "wave23_dist_m": 440.0,
+        "ws23_spearman": 0.3909,
+        "ws23_best_true_cov_pct": 33.33
+      },
+      {
+        "perm": "S1->S2->S0",
+        "policy": "B3_Reactive_Reset",
+        "coverage_pct": 49.037,
+        "wave1_cov_pct": 43.722,
+        "wave23_cov_pct": 51.694,
+        "mean_rate_mbps": 6.441,
+        "travel_dist_m": 1180.0,
+        "wave23_dist_m": 880.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S1->S2->S0",
+        "policy": "M_SpatialOnly",
+        "coverage_pct": 52.993,
+        "wave1_cov_pct": 48.398,
+        "wave23_cov_pct": 55.291,
+        "mean_rate_mbps": 6.743,
+        "travel_dist_m": 1824.0,
+        "wave23_dist_m": 1224.0,
+        "ws23_spearman": 0.3909,
+        "ws23_best_true_cov_pct": 33.33
+      },
+      {
+        "perm": "S1->S2->S0",
+        "policy": "M_VoxelSpatial_Reset",
+        "coverage_pct": 56.37,
+        "wave1_cov_pct": 58.344,
+        "wave23_cov_pct": 55.384,
+        "mean_rate_mbps": 7.512,
+        "travel_dist_m": 1232.0,
+        "wave23_dist_m": 1072.0,
+        "ws23_spearman": 0.3909,
+        "ws23_best_true_cov_pct": 33.33
+      },
+      {
+        "perm": "S1->S2->S0",
+        "policy": "Proposed_VoxelSpatial_Persist",
+        "coverage_pct": 55.246,
+        "wave1_cov_pct": 58.344,
+        "wave23_cov_pct": 53.697,
+        "mean_rate_mbps": 7.57,
+        "travel_dist_m": 1304.0,
+        "wave23_dist_m": 1144.0,
+        "ws23_spearman": 0.4718,
+        "ws23_best_true_cov_pct": 44.66
+      },
+      {
+        "perm": "S1->S2->S0",
+        "policy": "Oracle_MultiWave",
+        "coverage_pct": 64.874,
+        "wave1_cov_pct": 58.9,
+        "wave23_cov_pct": 67.861,
+        "mean_rate_mbps": 7.897,
+        "travel_dist_m": 680.0,
+        "wave23_dist_m": 560.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S2->S0->S1",
+        "policy": "B2_CoarseReinit",
+        "coverage_pct": 32.181,
+        "wave1_cov_pct": 53.333,
+        "wave23_cov_pct": 21.605,
+        "mean_rate_mbps": 4.826,
+        "travel_dist_m": 500.0,
+        "wave23_dist_m": 500.0,
+        "ws23_spearman": 0.3241,
+        "ws23_best_true_cov_pct": 20.0
+      },
+      {
+        "perm": "S2->S0->S1",
+        "policy": "B3_Reactive_Reset",
+        "coverage_pct": 44.576,
+        "wave1_cov_pct": 56.233,
+        "wave23_cov_pct": 38.748,
+        "mean_rate_mbps": 6.24,
+        "travel_dist_m": 1204.0,
+        "wave23_dist_m": 824.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S2->S0->S1",
+        "policy": "M_SpatialOnly",
+        "coverage_pct": 51.558,
+        "wave1_cov_pct": 71.647,
+        "wave23_cov_pct": 41.513,
+        "mean_rate_mbps": 6.786,
+        "travel_dist_m": 1580.0,
+        "wave23_dist_m": 1300.0,
+        "ws23_spearman": 0.3242,
+        "ws23_best_true_cov_pct": 20.0
+      },
+      {
+        "perm": "S2->S0->S1",
+        "policy": "M_VoxelSpatial_Reset",
+        "coverage_pct": 49.375,
+        "wave1_cov_pct": 64.633,
+        "wave23_cov_pct": 41.746,
+        "mean_rate_mbps": 6.606,
+        "travel_dist_m": 1412.0,
+        "wave23_dist_m": 1124.0,
+        "ws23_spearman": 0.3242,
+        "ws23_best_true_cov_pct": 20.0
+      },
+      {
+        "perm": "S2->S0->S1",
+        "policy": "Proposed_VoxelSpatial_Persist",
+        "coverage_pct": 51.381,
+        "wave1_cov_pct": 64.633,
+        "wave23_cov_pct": 44.755,
+        "mean_rate_mbps": 7.027,
+        "travel_dist_m": 1312.0,
+        "wave23_dist_m": 1024.0,
+        "ws23_spearman": 0.5221,
+        "ws23_best_true_cov_pct": 30.0
+      },
+      {
+        "perm": "S2->S0->S1",
+        "policy": "Oracle_MultiWave",
+        "coverage_pct": 65.855,
+        "wave1_cov_pct": 83.533,
+        "wave23_cov_pct": 57.016,
+        "mean_rate_mbps": 7.545,
+        "travel_dist_m": 520.0,
+        "wave23_dist_m": 360.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S2->S1->S0",
+        "policy": "B2_CoarseReinit",
+        "coverage_pct": 34.711,
+        "wave1_cov_pct": 53.333,
+        "wave23_cov_pct": 25.4,
+        "mean_rate_mbps": 5.16,
+        "travel_dist_m": 740.0,
+        "wave23_dist_m": 740.0,
+        "ws23_spearman": 0.3241,
+        "ws23_best_true_cov_pct": 20.0
+      },
+      {
+        "perm": "S2->S1->S0",
+        "policy": "B3_Reactive_Reset",
+        "coverage_pct": 43.283,
+        "wave1_cov_pct": 56.233,
+        "wave23_cov_pct": 36.808,
+        "mean_rate_mbps": 6.211,
+        "travel_dist_m": 1032.0,
+        "wave23_dist_m": 652.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      },
+      {
+        "perm": "S2->S1->S0",
+        "policy": "M_SpatialOnly",
+        "coverage_pct": 56.64,
+        "wave1_cov_pct": 73.549,
+        "wave23_cov_pct": 48.186,
+        "mean_rate_mbps": 7.427,
+        "travel_dist_m": 1324.0,
+        "wave23_dist_m": 1032.0,
+        "ws23_spearman": 0.3242,
+        "ws23_best_true_cov_pct": 20.0
+      },
+      {
+        "perm": "S2->S1->S0",
+        "policy": "M_VoxelSpatial_Reset",
+        "coverage_pct": 53.726,
+        "wave1_cov_pct": 64.609,
+        "wave23_cov_pct": 48.284,
+        "mean_rate_mbps": 6.991,
+        "travel_dist_m": 1076.0,
+        "wave23_dist_m": 772.0,
+        "ws23_spearman": 0.3242,
+        "ws23_best_true_cov_pct": 20.0
+      },
+      {
+        "perm": "S2->S1->S0",
+        "policy": "Proposed_VoxelSpatial_Persist",
+        "coverage_pct": 53.634,
+        "wave1_cov_pct": 64.609,
+        "wave23_cov_pct": 48.146,
+        "mean_rate_mbps": 7.224,
+        "travel_dist_m": 1040.0,
+        "wave23_dist_m": 736.0,
+        "ws23_spearman": 0.4885,
+        "ws23_best_true_cov_pct": 32.67
+      },
+      {
+        "perm": "S2->S1->S0",
+        "policy": "Oracle_MultiWave",
+        "coverage_pct": 66.574,
+        "wave1_cov_pct": 83.533,
+        "wave23_cov_pct": 58.094,
+        "mean_rate_mbps": 7.645,
+        "travel_dist_m": 460.0,
+        "wave23_dist_m": 300.0,
+        "ws23_spearman": null,
+        "ws23_best_true_cov_pct": null
+      }
+    ]
+  },
+  "E002_C_backhaul_sensitivity": {
+    "Unlimited": {
+      "B2_CoarseReinit": {
+        "coverage_pct": 31.111,
+        "mean_rate_mbps": 4.776,
+        "travel_dist_m": 0.0
+      },
+      "B3_Reactive_Reset": {
+        "coverage_pct": 49.348,
+        "mean_rate_mbps": 6.776,
+        "travel_dist_m": 413.3
+      },
+      "Proposed_VoxelSpatial_Persist": {
+        "coverage_pct": 56.686,
+        "mean_rate_mbps": 7.758,
+        "travel_dist_m": 310.7
+      },
+      "Oracle_MultiWave": {
+        "coverage_pct": 66.392,
+        "mean_rate_mbps": 8.26,
+        "travel_dist_m": 160.0
+      },
+      "Proposed_GCR_vs_B2": 72.49,
+      "Proposed_GCR_vs_B3": 43.05
+    },
+    "120Mbps": {
+      "B2_CoarseReinit": {
+        "coverage_pct": 28.926,
+        "mean_rate_mbps": 4.499,
+        "travel_dist_m": 6.7
+      },
+      "B3_Reactive_Reset": {
+        "coverage_pct": 49.348,
+        "mean_rate_mbps": 6.427,
+        "travel_dist_m": 413.3
+      },
+      "Proposed_VoxelSpatial_Persist": {
+        "coverage_pct": 56.638,
+        "mean_rate_mbps": 7.114,
+        "travel_dist_m": 316.0
+      },
+      "Oracle_MultiWave": {
+        "coverage_pct": 66.392,
+        "mean_rate_mbps": 7.165,
+        "travel_dist_m": 160.0
+      },
+      "Proposed_GCR_vs_B2": 73.97,
+      "Proposed_GCR_vs_B3": 42.77
+    },
+    "90Mbps": {
+      "B2_CoarseReinit": {
+        "coverage_pct": 31.774,
+        "mean_rate_mbps": 3.461,
+        "travel_dist_m": 106.7
+      },
+      "B3_Reactive_Reset": {
+        "coverage_pct": 49.348,
+        "mean_rate_mbps": 5.7,
+        "travel_dist_m": 413.3
+      },
+      "Proposed_VoxelSpatial_Persist": {
+        "coverage_pct": 57.295,
+        "mean_rate_mbps": 5.791,
+        "travel_dist_m": 298.7
+      },
+      "Oracle_MultiWave": {
+        "coverage_pct": 66.392,
+        "mean_rate_mbps": 5.872,
+        "travel_dist_m": 160.0
+      },
+      "Proposed_GCR_vs_B2": 73.72,
+      "Proposed_GCR_vs_B3": 46.63
+    },
+    "60Mbps": {
+      "B2_CoarseReinit": {
+        "coverage_pct": 31.111,
+        "mean_rate_mbps": 3.336,
+        "travel_dist_m": 0.0
+      },
+      "B3_Reactive_Reset": {
+        "coverage_pct": 49.787,
+        "mean_rate_mbps": 3.99,
+        "travel_dist_m": 370.7
+      },
+      "Proposed_VoxelSpatial_Persist": {
+        "coverage_pct": 51.551,
+        "mean_rate_mbps": 3.957,
+        "travel_dist_m": 297.3
+      },
+      "Oracle_MultiWave": {
+        "coverage_pct": 64.429,
+        "mean_rate_mbps": 3.997,
+        "travel_dist_m": 160.0
+      },
+      "Proposed_GCR_vs_B2": 61.35,
+      "Proposed_GCR_vs_B3": 12.05
+    }
+  },
+  "elapsed_s": 581.65,
+  "E002_B_persist_fix_per_perm": [
+    {
+      "perm": "S0->S1->S2",
+      "coverage_pct": 54.17,
+      "wave1_cov_pct": 54.505,
+      "wave23_cov_pct": 54.002,
+      "mean_rate_mbps": 6.888,
+      "travel_dist_m": 1028.0,
+      "wave23_dist_m": 700.0,
+      "ws23_spearman": 0.6059,
+      "ws23_best_true_cov_pct": 43.34
+    },
+    {
+      "perm": "S0->S2->S1",
+      "coverage_pct": 53.015,
+      "wave1_cov_pct": 53.896,
+      "wave23_cov_pct": 52.575,
+      "mean_rate_mbps": 6.953,
+      "travel_dist_m": 1156.0,
+      "wave23_dist_m": 788.0,
+      "ws23_spearman": 0.5861,
+      "ws23_best_true_cov_pct": 44.0
+    },
+    {
+      "perm": "S1->S0->S2",
+      "coverage_pct": 55.959,
+      "wave1_cov_pct": 58.344,
+      "wave23_cov_pct": 54.768,
+      "mean_rate_mbps": 7.614,
+      "travel_dist_m": 968.0,
+      "wave23_dist_m": 808.0,
+      "ws23_spearman": 0.4859,
+      "ws23_best_true_cov_pct": 46.66
+    },
+    {
+      "perm": "S1->S2->S0",
+      "coverage_pct": 54.287,
+      "wave1_cov_pct": 58.344,
+      "wave23_cov_pct": 52.259,
+      "mean_rate_mbps": 7.557,
+      "travel_dist_m": 1396.0,
+      "wave23_dist_m": 1236.0,
+      "ws23_spearman": 0.4556,
+      "ws23_best_true_cov_pct": 43.33
+    },
+    {
+      "perm": "S2->S0->S1",
+      "coverage_pct": 50.609,
+      "wave1_cov_pct": 65.082,
+      "wave23_cov_pct": 43.372,
+      "mean_rate_mbps": 6.835,
+      "travel_dist_m": 1076.0,
+      "wave23_dist_m": 820.0,
+      "ws23_spearman": 0.529,
+      "ws23_best_true_cov_pct": 32.0
+    },
+    {
+      "perm": "S2->S1->S0",
+      "coverage_pct": 56.145,
+      "wave1_cov_pct": 65.254,
+      "wave23_cov_pct": 51.591,
+      "mean_rate_mbps": 7.677,
+      "travel_dist_m": 1180.0,
+      "wave23_dist_m": 924.0,
+      "ws23_spearman": 0.4204,
+      "ws23_best_true_cov_pct": 32.67
+    }
+  ]
+}

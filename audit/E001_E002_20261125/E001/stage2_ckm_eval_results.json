@@ -1,0 +1,1073 @@
+{
+  "noise_std_db": 2.0,
+  "layouts": {
+    "seed_0": {
+      "budget_5": {
+        "CoarseStatic": {
+          "vis_mae_db": 15.3847,
+          "unvis_mae_db": 9.843,
+          "unvis_rmse_db": 17.7267,
+          "unvis_mae_by_dist": {
+            "<=25m": 16.548,
+            "25-45m": 15.533,
+            "45-65m": 14.527,
+            ">65m": 9.169
+          },
+          "site_cov_mae_pp": 12.28,
+          "site_rate_mae_mbps": 1.379,
+          "spearman_score": 0.253,
+          "spearman_rate": 0.3642,
+          "top5_hit_in_true_top10": 0.0,
+          "top10_recall": 0.0,
+          "pred_best_true_cov_pct": 13.33,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "DirectObsOnly": {
+          "vis_mae_db": 0.8677,
+          "unvis_mae_db": 9.843,
+          "unvis_rmse_db": 17.7267,
+          "unvis_mae_by_dist": {
+            "<=25m": 16.548,
+            "25-45m": 15.533,
+            "45-65m": 14.527,
+            ">65m": 9.169
+          },
+          "site_cov_mae_pp": 11.6867,
+          "site_rate_mae_mbps": 1.3233,
+          "spearman_score": 0.3024,
+          "spearman_rate": 0.4067,
+          "top5_hit_in_true_top10": 0.0,
+          "top10_recall": 0.1,
+          "pred_best_true_cov_pct": 40.0,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "SpatialKernel": {
+          "vis_mae_db": 2.291,
+          "unvis_mae_db": 9.478,
+          "unvis_rmse_db": 16.9303,
+          "unvis_mae_by_dist": {
+            "<=25m": 12.188,
+            "25-45m": 12.257,
+            "45-65m": 13.168,
+            ">65m": 9.1
+          },
+          "site_cov_mae_pp": 10.3333,
+          "site_rate_mae_mbps": 1.139,
+          "spearman_score": 0.4573,
+          "spearman_rate": 0.5578,
+          "top5_hit_in_true_top10": 0.6667,
+          "top10_recall": 0.2667,
+          "pred_best_true_cov_pct": 26.6667,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "GeoAwareKernel": {
+          "vis_mae_db": 2.1183,
+          "unvis_mae_db": 9.4963,
+          "unvis_rmse_db": 17.0457,
+          "unvis_mae_by_dist": {
+            "<=25m": 11.936,
+            "25-45m": 12.401,
+            "45-65m": 13.405,
+            ">65m": 9.116
+          },
+          "site_cov_mae_pp": 10.5133,
+          "site_rate_mae_mbps": 1.1957,
+          "spearman_score": 0.4339,
+          "spearman_rate": 0.5256,
+          "top5_hit_in_true_top10": 0.3333,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 26.6667,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Only": {
+          "vis_mae_db": 1.495,
+          "unvis_mae_db": 9.0797,
+          "unvis_rmse_db": 15.9707,
+          "unvis_mae_by_dist": {
+            "<=25m": 12.349,
+            "25-45m": 12.647,
+            "45-65m": 12.408,
+            ">65m": 8.675
+          },
+          "site_cov_mae_pp": 9.1367,
+          "site_rate_mae_mbps": 0.907,
+          "spearman_score": 0.4709,
+          "spearman_rate": 0.6335,
+          "top5_hit_in_true_top10": 1.6667,
+          "top10_recall": 0.3,
+          "pred_best_true_cov_pct": 60.0,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Hybrid": {
+          "vis_mae_db": 1.6207,
+          "unvis_mae_db": 8.972,
+          "unvis_rmse_db": 15.8333,
+          "unvis_mae_by_dist": {
+            "<=25m": 11.382,
+            "25-45m": 11.868,
+            "45-65m": 12.15,
+            ">65m": 8.633
+          },
+          "site_cov_mae_pp": 8.9433,
+          "site_rate_mae_mbps": 0.8897,
+          "spearman_score": 0.4932,
+          "spearman_rate": 0.6479,
+          "top5_hit_in_true_top10": 1.6667,
+          "top10_recall": 0.3,
+          "pred_best_true_cov_pct": 60.0,
+          "oracle_best_true_cov_pct": 60.0
+        }
+      },
+      "budget_15": {
+        "CoarseStatic": {
+          "vis_mae_db": 14.4647,
+          "unvis_mae_db": 9.653,
+          "unvis_rmse_db": 17.5127,
+          "unvis_mae_by_dist": {
+            "<=25m": 14.41,
+            "25-45m": 13.945,
+            "45-65m": 13.324,
+            ">65m": 8.853
+          },
+          "site_cov_mae_pp": 12.28,
+          "site_rate_mae_mbps": 1.379,
+          "spearman_score": 0.253,
+          "spearman_rate": 0.3642,
+          "top5_hit_in_true_top10": 0.0,
+          "top10_recall": 0.0,
+          "pred_best_true_cov_pct": 13.33,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "DirectObsOnly": {
+          "vis_mae_db": 0.8247,
+          "unvis_mae_db": 9.653,
+          "unvis_rmse_db": 17.5127,
+          "unvis_mae_by_dist": {
+            "<=25m": 14.41,
+            "25-45m": 13.945,
+            "45-65m": 13.324,
+            ">65m": 8.853
+          },
+          "site_cov_mae_pp": 10.75,
+          "site_rate_mae_mbps": 1.216,
+          "spearman_score": 0.3387,
+          "spearman_rate": 0.4464,
+          "top5_hit_in_true_top10": 0.0,
+          "top10_recall": 0.1,
+          "pred_best_true_cov_pct": 35.5567,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "SpatialKernel": {
+          "vis_mae_db": 2.1987,
+          "unvis_mae_db": 9.287,
+          "unvis_rmse_db": 16.504,
+          "unvis_mae_by_dist": {
+            "<=25m": 11.361,
+            "25-45m": 11.596,
+            "45-65m": 12.452,
+            ">65m": 8.797
+          },
+          "site_cov_mae_pp": 9.0233,
+          "site_rate_mae_mbps": 0.975,
+          "spearman_score": 0.4888,
+          "spearman_rate": 0.5816,
+          "top5_hit_in_true_top10": 1.3333,
+          "top10_recall": 0.1667,
+          "pred_best_true_cov_pct": 35.5567,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "GeoAwareKernel": {
+          "vis_mae_db": 1.9363,
+          "unvis_mae_db": 9.2357,
+          "unvis_rmse_db": 16.571,
+          "unvis_mae_by_dist": {
+            "<=25m": 10.87,
+            "25-45m": 11.385,
+            "45-65m": 12.278,
+            ">65m": 8.792
+          },
+          "site_cov_mae_pp": 9.2867,
+          "site_rate_mae_mbps": 1.018,
+          "spearman_score": 0.4686,
+          "spearman_rate": 0.5592,
+          "top5_hit_in_true_top10": 0.6667,
+          "top10_recall": 0.1667,
+          "pred_best_true_cov_pct": 31.1133,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Only": {
+          "vis_mae_db": 1.4283,
+          "unvis_mae_db": 8.9177,
+          "unvis_rmse_db": 15.6017,
+          "unvis_mae_by_dist": {
+            "<=25m": 11.028,
+            "25-45m": 11.201,
+            "45-65m": 11.442,
+            ">65m": 8.488
+          },
+          "site_cov_mae_pp": 8.0433,
+          "site_rate_mae_mbps": 0.8513,
+          "spearman_score": 0.5279,
+          "spearman_rate": 0.6566,
+          "top5_hit_in_true_top10": 1.3333,
+          "top10_recall": 0.2333,
+          "pred_best_true_cov_pct": 48.89,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Hybrid": {
+          "vis_mae_db": 1.5543,
+          "unvis_mae_db": 8.8017,
+          "unvis_rmse_db": 15.4667,
+          "unvis_mae_by_dist": {
+            "<=25m": 10.549,
+            "25-45m": 10.878,
+            "45-65m": 11.241,
+            ">65m": 8.415
+          },
+          "site_cov_mae_pp": 8.0033,
+          "site_rate_mae_mbps": 0.8353,
+          "spearman_score": 0.5352,
+          "spearman_rate": 0.6672,
+          "top5_hit_in_true_top10": 1.3333,
+          "top10_recall": 0.2667,
+          "pred_best_true_cov_pct": 60.0,
+          "oracle_best_true_cov_pct": 60.0
+        }
+      },
+      "budget_30": {
+        "CoarseStatic": {
+          "vis_mae_db": 12.5263,
+          "unvis_mae_db": 9.584,
+          "unvis_rmse_db": 17.4593,
+          "unvis_mae_by_dist": {
+            "<=25m": 12.115,
+            "25-45m": 13.524,
+            "45-65m": 13.086,
+            ">65m": 8.491
+          },
+          "site_cov_mae_pp": 12.28,
+          "site_rate_mae_mbps": 1.379,
+          "spearman_score": 0.253,
+          "spearman_rate": 0.3642,
+          "top5_hit_in_true_top10": 0.0,
+          "top10_recall": 0.0,
+          "pred_best_true_cov_pct": 13.33,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "DirectObsOnly": {
+          "vis_mae_db": 0.9377,
+          "unvis_mae_db": 9.584,
+          "unvis_rmse_db": 17.4593,
+          "unvis_mae_by_dist": {
+            "<=25m": 12.115,
+            "25-45m": 13.524,
+            "45-65m": 13.086,
+            ">65m": 8.491
+          },
+          "site_cov_mae_pp": 9.82,
+          "site_rate_mae_mbps": 1.1217,
+          "spearman_score": 0.3433,
+          "spearman_rate": 0.4497,
+          "top5_hit_in_true_top10": 0.3333,
+          "top10_recall": 0.1667,
+          "pred_best_true_cov_pct": 35.5567,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "SpatialKernel": {
+          "vis_mae_db": 2.099,
+          "unvis_mae_db": 9.149,
+          "unvis_rmse_db": 16.328,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.579,
+            "25-45m": 11.709,
+            "45-65m": 12.54,
+            ">65m": 8.448
+          },
+          "site_cov_mae_pp": 8.06,
+          "site_rate_mae_mbps": 0.8713,
+          "spearman_score": 0.4922,
+          "spearman_rate": 0.6164,
+          "top5_hit_in_true_top10": 1.6667,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 53.3333,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "GeoAwareKernel": {
+          "vis_mae_db": 1.892,
+          "unvis_mae_db": 9.024,
+          "unvis_rmse_db": 16.2847,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.038,
+            "25-45m": 11.242,
+            "45-65m": 12.235,
+            ">65m": 8.44
+          },
+          "site_cov_mae_pp": 8.38,
+          "site_rate_mae_mbps": 0.9273,
+          "spearman_score": 0.4484,
+          "spearman_rate": 0.5672,
+          "top5_hit_in_true_top10": 1.0,
+          "top10_recall": 0.1667,
+          "pred_best_true_cov_pct": 24.4467,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Only": {
+          "vis_mae_db": 1.4417,
+          "unvis_mae_db": 8.893,
+          "unvis_rmse_db": 15.5367,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.563,
+            "25-45m": 11.288,
+            "45-65m": 11.624,
+            ">65m": 8.259
+          },
+          "site_cov_mae_pp": 7.5967,
+          "site_rate_mae_mbps": 0.8233,
+          "spearman_score": 0.5321,
+          "spearman_rate": 0.6679,
+          "top5_hit_in_true_top10": 1.3333,
+          "top10_recall": 0.3,
+          "pred_best_true_cov_pct": 48.89,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Hybrid": {
+          "vis_mae_db": 1.637,
+          "unvis_mae_db": 8.715,
+          "unvis_rmse_db": 15.3557,
+          "unvis_mae_by_dist": {
+            "<=25m": 8.918,
+            "25-45m": 10.709,
+            "45-65m": 11.393,
+            ">65m": 8.18
+          },
+          "site_cov_mae_pp": 7.4933,
+          "site_rate_mae_mbps": 0.8157,
+          "spearman_score": 0.5479,
+          "spearman_rate": 0.6763,
+          "top5_hit_in_true_top10": 1.6667,
+          "top10_recall": 0.3,
+          "pred_best_true_cov_pct": 48.89,
+          "oracle_best_true_cov_pct": 60.0
+        }
+      }
+    },
+    "seed_1": {
+      "budget_5": {
+        "CoarseStatic": {
+          "vis_mae_db": 13.596,
+          "unvis_mae_db": 9.738,
+          "unvis_rmse_db": 17.284,
+          "unvis_mae_by_dist": {
+            "<=25m": 12.257,
+            "25-45m": 8.844,
+            "45-65m": 10.352,
+            ">65m": 9.678
+          },
+          "site_cov_mae_pp": 11.74,
+          "site_rate_mae_mbps": 1.264,
+          "spearman_score": 0.3953,
+          "spearman_rate": 0.5762,
+          "top5_hit_in_true_top10": 2.0,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 26.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "DirectObsOnly": {
+          "vis_mae_db": 0.955,
+          "unvis_mae_db": 9.738,
+          "unvis_rmse_db": 17.284,
+          "unvis_mae_by_dist": {
+            "<=25m": 12.257,
+            "25-45m": 8.844,
+            "45-65m": 10.352,
+            ">65m": 9.678
+          },
+          "site_cov_mae_pp": 11.42,
+          "site_rate_mae_mbps": 1.24,
+          "spearman_score": 0.3982,
+          "spearman_rate": 0.5751,
+          "top5_hit_in_true_top10": 2.0,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 26.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "SpatialKernel": {
+          "vis_mae_db": 2.175,
+          "unvis_mae_db": 9.817,
+          "unvis_rmse_db": 17.1573,
+          "unvis_mae_by_dist": {
+            "<=25m": 10.103,
+            "25-45m": 9.565,
+            "45-65m": 11.265,
+            ">65m": 9.714
+          },
+          "site_cov_mae_pp": 11.17,
+          "site_rate_mae_mbps": 1.2363,
+          "spearman_score": 0.4007,
+          "spearman_rate": 0.5493,
+          "top5_hit_in_true_top10": 1.0,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 6.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "GeoAwareKernel": {
+          "vis_mae_db": 1.7963,
+          "unvis_mae_db": 9.6833,
+          "unvis_rmse_db": 17.0617,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.386,
+            "25-45m": 8.601,
+            "45-65m": 10.359,
+            ">65m": 9.682
+          },
+          "site_cov_mae_pp": 11.11,
+          "site_rate_mae_mbps": 1.211,
+          "spearman_score": 0.4068,
+          "spearman_rate": 0.5657,
+          "top5_hit_in_true_top10": 2.0,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 6.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Only": {
+          "vis_mae_db": 1.5673,
+          "unvis_mae_db": 9.871,
+          "unvis_rmse_db": 16.6967,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.844,
+            "25-45m": 8.109,
+            "45-65m": 10.172,
+            ">65m": 9.919
+          },
+          "site_cov_mae_pp": 10.4267,
+          "site_rate_mae_mbps": 1.188,
+          "spearman_score": 0.4208,
+          "spearman_rate": 0.5441,
+          "top5_hit_in_true_top10": 1.6667,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 26.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Hybrid": {
+          "vis_mae_db": 1.7263,
+          "unvis_mae_db": 9.7147,
+          "unvis_rmse_db": 16.6797,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.719,
+            "25-45m": 8.465,
+            "45-65m": 10.173,
+            ">65m": 9.73
+          },
+          "site_cov_mae_pp": 10.39,
+          "site_rate_mae_mbps": 1.1977,
+          "spearman_score": 0.4237,
+          "spearman_rate": 0.5331,
+          "top5_hit_in_true_top10": 1.6667,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 26.67,
+          "oracle_best_true_cov_pct": 60.0
+        }
+      },
+      "budget_15": {
+        "CoarseStatic": {
+          "vis_mae_db": 9.989,
+          "unvis_mae_db": 9.8087,
+          "unvis_rmse_db": 17.3747,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.292,
+            "25-45m": 7.466,
+            "45-65m": 8.291,
+            ">65m": 10.254
+          },
+          "site_cov_mae_pp": 11.74,
+          "site_rate_mae_mbps": 1.264,
+          "spearman_score": 0.3953,
+          "spearman_rate": 0.5762,
+          "top5_hit_in_true_top10": 2.0,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 26.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "DirectObsOnly": {
+          "vis_mae_db": 0.8617,
+          "unvis_mae_db": 9.8087,
+          "unvis_rmse_db": 17.3747,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.292,
+            "25-45m": 7.466,
+            "45-65m": 8.291,
+            ">65m": 10.254
+          },
+          "site_cov_mae_pp": 11.0533,
+          "site_rate_mae_mbps": 1.201,
+          "spearman_score": 0.4116,
+          "spearman_rate": 0.5788,
+          "top5_hit_in_true_top10": 2.0,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 26.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "SpatialKernel": {
+          "vis_mae_db": 2.0413,
+          "unvis_mae_db": 9.8923,
+          "unvis_rmse_db": 17.1593,
+          "unvis_mae_by_dist": {
+            "<=25m": 8.767,
+            "25-45m": 7.982,
+            "45-65m": 9.004,
+            ">65m": 10.264
+          },
+          "site_cov_mae_pp": 10.96,
+          "site_rate_mae_mbps": 1.19,
+          "spearman_score": 0.4079,
+          "spearman_rate": 0.5467,
+          "top5_hit_in_true_top10": 1.0,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 6.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "GeoAwareKernel": {
+          "vis_mae_db": 1.718,
+          "unvis_mae_db": 9.761,
+          "unvis_rmse_db": 17.0737,
+          "unvis_mae_by_dist": {
+            "<=25m": 8.109,
+            "25-45m": 7.45,
+            "45-65m": 8.449,
+            ">65m": 10.247
+          },
+          "site_cov_mae_pp": 10.8233,
+          "site_rate_mae_mbps": 1.1727,
+          "spearman_score": 0.4082,
+          "spearman_rate": 0.5628,
+          "top5_hit_in_true_top10": 2.0,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 6.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Only": {
+          "vis_mae_db": 1.4213,
+          "unvis_mae_db": 10.0137,
+          "unvis_rmse_db": 16.6863,
+          "unvis_mae_by_dist": {
+            "<=25m": 8.847,
+            "25-45m": 7.654,
+            "45-65m": 8.833,
+            ">65m": 10.441
+          },
+          "site_cov_mae_pp": 10.1433,
+          "site_rate_mae_mbps": 1.1567,
+          "spearman_score": 0.4497,
+          "spearman_rate": 0.5483,
+          "top5_hit_in_true_top10": 2.0,
+          "top10_recall": 0.2333,
+          "pred_best_true_cov_pct": 40.0033,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Hybrid": {
+          "vis_mae_db": 1.6187,
+          "unvis_mae_db": 9.839,
+          "unvis_rmse_db": 16.61,
+          "unvis_mae_by_dist": {
+            "<=25m": 8.54,
+            "25-45m": 7.725,
+            "45-65m": 8.97,
+            ">65m": 10.218
+          },
+          "site_cov_mae_pp": 10.0867,
+          "site_rate_mae_mbps": 1.1567,
+          "spearman_score": 0.4512,
+          "spearman_rate": 0.5423,
+          "top5_hit_in_true_top10": 1.6667,
+          "top10_recall": 0.2333,
+          "pred_best_true_cov_pct": 40.0033,
+          "oracle_best_true_cov_pct": 60.0
+        }
+      },
+      "budget_30": {
+        "CoarseStatic": {
+          "vis_mae_db": 8.339,
+          "unvis_mae_db": 10.0377,
+          "unvis_rmse_db": 17.6163,
+          "unvis_mae_by_dist": {
+            "<=25m": 8.085,
+            "25-45m": 7.855,
+            "45-65m": 9.341,
+            ">65m": 10.606
+          },
+          "site_cov_mae_pp": 11.74,
+          "site_rate_mae_mbps": 1.264,
+          "spearman_score": 0.3953,
+          "spearman_rate": 0.5762,
+          "top5_hit_in_true_top10": 2.0,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 26.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "DirectObsOnly": {
+          "vis_mae_db": 0.9,
+          "unvis_mae_db": 10.0377,
+          "unvis_rmse_db": 17.6163,
+          "unvis_mae_by_dist": {
+            "<=25m": 8.085,
+            "25-45m": 7.855,
+            "45-65m": 9.341,
+            ">65m": 10.606
+          },
+          "site_cov_mae_pp": 10.58,
+          "site_rate_mae_mbps": 1.15,
+          "spearman_score": 0.4321,
+          "spearman_rate": 0.5982,
+          "top5_hit_in_true_top10": 2.6667,
+          "top10_recall": 0.3667,
+          "pred_best_true_cov_pct": 26.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "SpatialKernel": {
+          "vis_mae_db": 1.859,
+          "unvis_mae_db": 10.0527,
+          "unvis_rmse_db": 17.375,
+          "unvis_mae_by_dist": {
+            "<=25m": 7.535,
+            "25-45m": 8.047,
+            "45-65m": 9.702,
+            ">65m": 10.613
+          },
+          "site_cov_mae_pp": 10.55,
+          "site_rate_mae_mbps": 1.1347,
+          "spearman_score": 0.4434,
+          "spearman_rate": 0.5823,
+          "top5_hit_in_true_top10": 1.6667,
+          "top10_recall": 0.3333,
+          "pred_best_true_cov_pct": 6.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "GeoAwareKernel": {
+          "vis_mae_db": 1.5857,
+          "unvis_mae_db": 9.905,
+          "unvis_rmse_db": 17.244,
+          "unvis_mae_by_dist": {
+            "<=25m": 6.759,
+            "25-45m": 7.572,
+            "45-65m": 9.296,
+            ">65m": 10.599
+          },
+          "site_cov_mae_pp": 10.36,
+          "site_rate_mae_mbps": 1.1097,
+          "spearman_score": 0.4394,
+          "spearman_rate": 0.5906,
+          "top5_hit_in_true_top10": 2.0,
+          "top10_recall": 0.3,
+          "pred_best_true_cov_pct": 6.67,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Only": {
+          "vis_mae_db": 1.3753,
+          "unvis_mae_db": 10.3187,
+          "unvis_rmse_db": 17.0097,
+          "unvis_mae_by_dist": {
+            "<=25m": 7.915,
+            "25-45m": 7.745,
+            "45-65m": 9.421,
+            ">65m": 10.988
+          },
+          "site_cov_mae_pp": 9.8367,
+          "site_rate_mae_mbps": 1.1153,
+          "spearman_score": 0.4659,
+          "spearman_rate": 0.5734,
+          "top5_hit_in_true_top10": 2.3333,
+          "top10_recall": 0.4333,
+          "pred_best_true_cov_pct": 60.0,
+          "oracle_best_true_cov_pct": 60.0
+        },
+        "VoxelSLF_Hybrid": {
+          "vis_mae_db": 1.5123,
+          "unvis_mae_db": 10.051,
+          "unvis_rmse_db": 16.8773,
+          "unvis_mae_by_dist": {
+            "<=25m": 7.446,
+            "25-45m": 7.729,
+            "45-65m": 9.436,
+            ">65m": 10.678
+          },
+          "site_cov_mae_pp": 9.6667,
+          "site_rate_mae_mbps": 1.1157,
+          "spearman_score": 0.4714,
+          "spearman_rate": 0.5662,
+          "top5_hit_in_true_top10": 2.6667,
+          "top10_recall": 0.4,
+          "pred_best_true_cov_pct": 48.89,
+          "oracle_best_true_cov_pct": 60.0
+        }
+      }
+    },
+    "seed_2": {
+      "budget_5": {
+        "CoarseStatic": {
+          "vis_mae_db": 9.8253,
+          "unvis_mae_db": 9.844,
+          "unvis_rmse_db": 17.6507,
+          "unvis_mae_by_dist": {
+            "<=25m": 10.439,
+            "25-45m": 12.328,
+            "45-65m": 12.808,
+            ">65m": 9.493
+          },
+          "site_cov_mae_pp": 12.93,
+          "site_rate_mae_mbps": 1.385,
+          "spearman_score": 0.5288,
+          "spearman_rate": 0.6599,
+          "top5_hit_in_true_top10": 0.0,
+          "top10_recall": 0.0,
+          "pred_best_true_cov_pct": 53.33,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "DirectObsOnly": {
+          "vis_mae_db": 1.213,
+          "unvis_mae_db": 9.844,
+          "unvis_rmse_db": 17.6507,
+          "unvis_mae_by_dist": {
+            "<=25m": 10.439,
+            "25-45m": 12.328,
+            "45-65m": 12.808,
+            ">65m": 9.493
+          },
+          "site_cov_mae_pp": 12.7067,
+          "site_rate_mae_mbps": 1.354,
+          "spearman_score": 0.5229,
+          "spearman_rate": 0.6602,
+          "top5_hit_in_true_top10": 0.0,
+          "top10_recall": 0.0333,
+          "pred_best_true_cov_pct": 51.11,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "SpatialKernel": {
+          "vis_mae_db": 2.3683,
+          "unvis_mae_db": 9.7777,
+          "unvis_rmse_db": 17.3713,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.595,
+            "25-45m": 12.13,
+            "45-65m": 12.654,
+            ">65m": 9.47
+          },
+          "site_cov_mae_pp": 12.1567,
+          "site_rate_mae_mbps": 1.3003,
+          "spearman_score": 0.5511,
+          "spearman_rate": 0.6765,
+          "top5_hit_in_true_top10": 1.3333,
+          "top10_recall": 0.1667,
+          "pred_best_true_cov_pct": 13.33,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "GeoAwareKernel": {
+          "vis_mae_db": 2.0337,
+          "unvis_mae_db": 9.7857,
+          "unvis_rmse_db": 17.3587,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.661,
+            "25-45m": 11.924,
+            "45-65m": 12.751,
+            ">65m": 9.487
+          },
+          "site_cov_mae_pp": 12.3267,
+          "site_rate_mae_mbps": 1.299,
+          "spearman_score": 0.537,
+          "spearman_rate": 0.6763,
+          "top5_hit_in_true_top10": 0.6667,
+          "top10_recall": 0.2,
+          "pred_best_true_cov_pct": 13.33,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "VoxelSLF_Only": {
+          "vis_mae_db": 1.589,
+          "unvis_mae_db": 9.7963,
+          "unvis_rmse_db": 17.004,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.089,
+            "25-45m": 12.124,
+            "45-65m": 12.925,
+            ">65m": 9.501
+          },
+          "site_cov_mae_pp": 11.89,
+          "site_rate_mae_mbps": 1.2223,
+          "spearman_score": 0.5581,
+          "spearman_rate": 0.6885,
+          "top5_hit_in_true_top10": 1.0,
+          "top10_recall": 0.1667,
+          "pred_best_true_cov_pct": 57.78,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "VoxelSLF_Hybrid": {
+          "vis_mae_db": 1.69,
+          "unvis_mae_db": 9.7357,
+          "unvis_rmse_db": 16.9817,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.207,
+            "25-45m": 12.147,
+            "45-65m": 12.967,
+            ">65m": 9.422
+          },
+          "site_cov_mae_pp": 11.8033,
+          "site_rate_mae_mbps": 1.2227,
+          "spearman_score": 0.5618,
+          "spearman_rate": 0.6884,
+          "top5_hit_in_true_top10": 1.0,
+          "top10_recall": 0.1667,
+          "pred_best_true_cov_pct": 57.78,
+          "oracle_best_true_cov_pct": 86.67
+        }
+      },
+      "budget_15": {
+        "CoarseStatic": {
+          "vis_mae_db": 11.5393,
+          "unvis_mae_db": 9.7277,
+          "unvis_rmse_db": 17.5473,
+          "unvis_mae_by_dist": {
+            "<=25m": 10.52,
+            "25-45m": 11.924,
+            "45-65m": 11.118,
+            ">65m": 9.424
+          },
+          "site_cov_mae_pp": 12.93,
+          "site_rate_mae_mbps": 1.385,
+          "spearman_score": 0.5288,
+          "spearman_rate": 0.6599,
+          "top5_hit_in_true_top10": 0.0,
+          "top10_recall": 0.0,
+          "pred_best_true_cov_pct": 53.33,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "DirectObsOnly": {
+          "vis_mae_db": 1.047,
+          "unvis_mae_db": 9.7277,
+          "unvis_rmse_db": 17.5473,
+          "unvis_mae_by_dist": {
+            "<=25m": 10.52,
+            "25-45m": 11.924,
+            "45-65m": 11.118,
+            ">65m": 9.424
+          },
+          "site_cov_mae_pp": 11.89,
+          "site_rate_mae_mbps": 1.2583,
+          "spearman_score": 0.5451,
+          "spearman_rate": 0.6835,
+          "top5_hit_in_true_top10": 0.3333,
+          "top10_recall": 0.1333,
+          "pred_best_true_cov_pct": 39.9967,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "SpatialKernel": {
+          "vis_mae_db": 2.413,
+          "unvis_mae_db": 9.6367,
+          "unvis_rmse_db": 17.1337,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.77,
+            "25-45m": 11.983,
+            "45-65m": 10.808,
+            ">65m": 9.395
+          },
+          "site_cov_mae_pp": 11.0067,
+          "site_rate_mae_mbps": 1.2043,
+          "spearman_score": 0.5659,
+          "spearman_rate": 0.6923,
+          "top5_hit_in_true_top10": 1.6667,
+          "top10_recall": 0.2667,
+          "pred_best_true_cov_pct": 48.8867,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "GeoAwareKernel": {
+          "vis_mae_db": 2.1413,
+          "unvis_mae_db": 9.5817,
+          "unvis_rmse_db": 17.087,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.203,
+            "25-45m": 11.542,
+            "45-65m": 10.763,
+            ">65m": 9.407
+          },
+          "site_cov_mae_pp": 11.2733,
+          "site_rate_mae_mbps": 1.2093,
+          "spearman_score": 0.5557,
+          "spearman_rate": 0.688,
+          "top5_hit_in_true_top10": 1.3333,
+          "top10_recall": 0.1667,
+          "pred_best_true_cov_pct": 46.6667,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "VoxelSLF_Only": {
+          "vis_mae_db": 1.5743,
+          "unvis_mae_db": 9.837,
+          "unvis_rmse_db": 16.749,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.79,
+            "25-45m": 12.248,
+            "45-65m": 11.625,
+            ">65m": 9.57
+          },
+          "site_cov_mae_pp": 10.8733,
+          "site_rate_mae_mbps": 1.1507,
+          "spearman_score": 0.5793,
+          "spearman_rate": 0.7078,
+          "top5_hit_in_true_top10": 1.0,
+          "top10_recall": 0.1333,
+          "pred_best_true_cov_pct": 62.2233,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "VoxelSLF_Hybrid": {
+          "vis_mae_db": 1.8213,
+          "unvis_mae_db": 9.6377,
+          "unvis_rmse_db": 16.6587,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.293,
+            "25-45m": 12.007,
+            "45-65m": 11.6,
+            ">65m": 9.388
+          },
+          "site_cov_mae_pp": 10.97,
+          "site_rate_mae_mbps": 1.1603,
+          "spearman_score": 0.5728,
+          "spearman_rate": 0.7038,
+          "top5_hit_in_true_top10": 1.0,
+          "top10_recall": 0.1667,
+          "pred_best_true_cov_pct": 62.2233,
+          "oracle_best_true_cov_pct": 86.67
+        }
+      },
+      "budget_30": {
+        "CoarseStatic": {
+          "vis_mae_db": 10.0993,
+          "unvis_mae_db": 9.806,
+          "unvis_rmse_db": 17.6637,
+          "unvis_mae_by_dist": {
+            "<=25m": 10.505,
+            "25-45m": 11.421,
+            "45-65m": 13.933,
+            ">65m": 9.384
+          },
+          "site_cov_mae_pp": 12.93,
+          "site_rate_mae_mbps": 1.385,
+          "spearman_score": 0.5288,
+          "spearman_rate": 0.6599,
+          "top5_hit_in_true_top10": 0.0,
+          "top10_recall": 0.0,
+          "pred_best_true_cov_pct": 53.33,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "DirectObsOnly": {
+          "vis_mae_db": 1.126,
+          "unvis_mae_db": 9.806,
+          "unvis_rmse_db": 17.6637,
+          "unvis_mae_by_dist": {
+            "<=25m": 10.505,
+            "25-45m": 11.421,
+            "45-65m": 13.933,
+            ">65m": 9.384
+          },
+          "site_cov_mae_pp": 11.1667,
+          "site_rate_mae_mbps": 1.208,
+          "spearman_score": 0.556,
+          "spearman_rate": 0.6873,
+          "top5_hit_in_true_top10": 1.0,
+          "top10_recall": 0.1667,
+          "pred_best_true_cov_pct": 64.4433,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "SpatialKernel": {
+          "vis_mae_db": 2.2433,
+          "unvis_mae_db": 9.62,
+          "unvis_rmse_db": 17.1307,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.195,
+            "25-45m": 11.259,
+            "45-65m": 13.283,
+            ">65m": 9.347
+          },
+          "site_cov_mae_pp": 10.59,
+          "site_rate_mae_mbps": 1.153,
+          "spearman_score": 0.5724,
+          "spearman_rate": 0.6992,
+          "top5_hit_in_true_top10": 3.0,
+          "top10_recall": 0.4,
+          "pred_best_true_cov_pct": 48.8867,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "GeoAwareKernel": {
+          "vis_mae_db": 2.0223,
+          "unvis_mae_db": 9.57,
+          "unvis_rmse_db": 17.0417,
+          "unvis_mae_by_dist": {
+            "<=25m": 8.663,
+            "25-45m": 11.011,
+            "45-65m": 13.306,
+            ">65m": 9.36
+          },
+          "site_cov_mae_pp": 10.6833,
+          "site_rate_mae_mbps": 1.1703,
+          "spearman_score": 0.5558,
+          "spearman_rate": 0.6861,
+          "top5_hit_in_true_top10": 2.6667,
+          "top10_recall": 0.3333,
+          "pred_best_true_cov_pct": 48.8867,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "VoxelSLF_Only": {
+          "vis_mae_db": 1.596,
+          "unvis_mae_db": 10.2467,
+          "unvis_rmse_db": 16.928,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.78,
+            "25-45m": 12.132,
+            "45-65m": 14.875,
+            ">65m": 9.908
+          },
+          "site_cov_mae_pp": 10.24,
+          "site_rate_mae_mbps": 1.1303,
+          "spearman_score": 0.5826,
+          "spearman_rate": 0.7108,
+          "top5_hit_in_true_top10": 2.6667,
+          "top10_recall": 0.3,
+          "pred_best_true_cov_pct": 73.3367,
+          "oracle_best_true_cov_pct": 86.67
+        },
+        "VoxelSLF_Hybrid": {
+          "vis_mae_db": 1.837,
+          "unvis_mae_db": 9.8003,
+          "unvis_rmse_db": 16.751,
+          "unvis_mae_by_dist": {
+            "<=25m": 9.139,
+            "25-45m": 11.893,
+            "45-65m": 14.69,
+            ">65m": 9.45
+          },
+          "site_cov_mae_pp": 10.3433,
+          "site_rate_mae_mbps": 1.139,
+          "spearman_score": 0.5746,
+          "spearman_rate": 0.7066,
+          "top5_hit_in_true_top10": 2.6667,
+          "top10_recall": 0.3,
+          "pred_best_true_cov_pct": 73.3367,
+          "oracle_best_true_cov_pct": 86.67
+        }
+      }
+    }
+  },
+  "cross_user_transfer": {
+    "seed_0": {
+      "coarse_holdout_user_mae_db": 9.961,
+      "voxel_slf_holdout_user_mae_db": 9.199,
+      "delta_db": -0.763
+    },
+    "seed_1": {
+      "coarse_holdout_user_mae_db": 9.82,
+      "voxel_slf_holdout_user_mae_db": 9.62,
+      "delta_db": -0.2
+    },
+    "seed_2": {
+      "coarse_holdout_user_mae_db": 9.844,
+      "voxel_slf_holdout_user_mae_db": 10.043,
+      "delta_db": 0.199
+    }
+  },
+  "elapsed_s": 4.12
+}
