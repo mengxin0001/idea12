@@ -1,0 +1,26 @@
+{
+  "attempts": 475920,
+  "censored": 12030,
+  "actions": 189455,
+  "received": 444480,
+  "runs": 2112,
+  "development": {
+    "attempts": 41040,
+    "censored": 487,
+    "actions": 12926,
+    "received": 38988,
+    "runs": 144
+  },
+  "oracle_paths": 36,
+  "dp_six_orders_seconds": {
+    "static": 0.1819470999762416,
+    "M10": 0.10190290003083646,
+    "M15": 0.16158979997271672,
+    "drift_mild": 0.292903000023216,
+    "drift_heavy": 0.3635552999912761,
+    "fixed_legacy15": 0.1444290999788791
+  },
+  "max_error": 6.661338147750939e-16,
+  "lock": "c77b9629779348ca1c9e24d5dfc6fd3c1e173d04157e7039501d24f5f2882c3b",
+  "wave0": 408
+}
